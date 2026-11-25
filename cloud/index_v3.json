@@ -1,9 +1,9 @@
 {
  "schema": 3,
- "generated": 1795394881,
+ "generated": 1795574282,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
- "base_url": "https://raw.githubusercontent.com/milkycloud-dev/notebuns-cdn-mirror/93eb2e8a039129f627d832cbb308589fb2fa0c35/cloud/",
+ "base_url": "https://raw.githubusercontent.com/milkycloud-dev/notebuns-cdn-mirror/0d5411e3faa2e8d439a5a65744ca8e24a318743c/cloud/",
  "managed_dirs": [
   "mods",
   "config",
@@ -1429,9 +1429,9 @@
    "sha256": "6be660e1f6d169553bf44f66d4f78bb9e96a1d66ce108d9608819e3ce6bfba34",
    "size": 783793
   },
-  "mods/bclib-21.0.29.jar": {
-   "sha256": "cf15a9c045d127c3b391945508ef8156bb8f6e2538eef8971ef9cc4b9c76d9ae",
-   "size": 2167867
+  "mods/bclib-21.0.30.jar": {
+   "sha256": "4b6f9afd5fc47783dc2a699d1c7b3cde78fb6fe641d9a33ccc552d4862ca43ca",
+   "size": 2172712
   },
   "mods/beautify-neoforge-1.21.1-2.0.2.jar": {
    "sha256": "30fe272345eb016408d9144a7d33795a8bff0f33f68d9ab71805d0088b818f26",
@@ -1845,9 +1845,9 @@
    "sha256": "14356642c4b6e863362804082f97d6a88eb0d3360f7b23c1ee35224cd804ac79",
    "size": 4519814
   },
-  "mods/worldweaver-21.0.31.jar": {
-   "sha256": "2800b8f3ba843e8cd24074d49f3d0c32a98a08c38542a47fddf9b7381f5b9cda",
-   "size": 2227497
+  "mods/worldweaver-21.0.32.jar": {
+   "sha256": "12025b63a463559cf7d46eba087d8759f5f12ed5f03f864616f33771127095bc",
+   "size": 2228832
   },
   "mods/wunderlib-21.0.11.jar": {
    "sha256": "2f39302b8da949195ffc57d07d0668f867c8ba9f2874bb6eef0bdd1e9fed9ba4",
@@ -1968,9 +1968,9 @@
  "_mirror": {
   "note": "Запасной индекс. Рабочий — download.inflexus.world/cloud/index_v3.json; сюда лаунчер приходит, только если тот не ответил. Генерируется автоматически (Relay 146, gh_mirror_sync.py) — руками не править.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1795394881,
+  "source_generated": 1795574282,
   "mirror": "https://github.com/milkycloud-dev/notebuns-cdn-mirror",
-  "commit": "93eb2e8a039129f627d832cbb308589fb2fa0c35",
-  "synced_at": "2026-11-23T00:53:06Z"
+  "commit": "0d5411e3faa2e8d439a5a65744ca8e24a318743c",
+  "synced_at": "2026-11-25T02:43:57Z"
  }
 }
