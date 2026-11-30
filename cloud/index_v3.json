@@ -1,9 +1,9 @@
 {
  "schema": 3,
- "generated": 1795831681,
+ "generated": 1796046601,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
- "base_url": "https://raw.githubusercontent.com/milkycloud-dev/notebuns-cdn-mirror/262db9c794567d5bd3b780d9793ff62c78ba309e/cloud/",
+ "base_url": "https://raw.githubusercontent.com/milkycloud-dev/notebuns-cdn-mirror/e5115eeb05b0335131d49c2fa5483d75ffec8c14/cloud/",
  "managed_dirs": [
   "mods",
   "config",
@@ -1593,9 +1593,9 @@
    "sha256": "6796004ed983691a502fb7686828d840adc79110ad8c582a68787a108a7ed355",
    "size": 453902
   },
-  "mods/immersive_melodies-neoforge-0.8.4+1.21.1.jar": {
-   "sha256": "05f47b74be4ee5dc578c14b703f1775df4ed44042573c790b96c1e03a52ca29e",
-   "size": 5572065
+  "mods/immersive_melodies-neoforge-0.8.5+1.21.1.jar": {
+   "sha256": "0b624c6a12186c417aedea93aae60407b703e4c42c520c2fe02962f4f85593c6",
+   "size": 5572863
   },
   "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar": {
    "sha256": "60d5f8bf52f25e9986440f4a4270a6bd986d9cff994510e1108ac1547063b314",
@@ -1968,9 +1968,9 @@
  "_mirror": {
   "note": "Запасной индекс. Рабочий — download.inflexus.world/cloud/index_v3.json; сюда лаунчер приходит, только если тот не ответил. Генерируется автоматически (Relay 146, gh_mirror_sync.py) — руками не править.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1795831681,
+  "source_generated": 1796046601,
   "mirror": "https://github.com/milkycloud-dev/notebuns-cdn-mirror",
-  "commit": "262db9c794567d5bd3b780d9793ff62c78ba309e",
-  "synced_at": "2026-11-28T02:13:08Z"
+  "commit": "e5115eeb05b0335131d49c2fa5483d75ffec8c14",
+  "synced_at": "2026-11-30T13:52:59Z"
  }
 }
