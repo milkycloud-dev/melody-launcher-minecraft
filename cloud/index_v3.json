@@ -1,9 +1,9 @@
 {
  "schema": 3,
- "generated": 1796046601,
+ "generated": 1796088481,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
- "base_url": "https://raw.githubusercontent.com/milkycloud-dev/notebuns-cdn-mirror/e5115eeb05b0335131d49c2fa5483d75ffec8c14/cloud/",
+ "base_url": "https://raw.githubusercontent.com/milkycloud-dev/notebuns-cdn-mirror/5c29df77f003328f49a8316a91d784f8181293af/cloud/",
  "managed_dirs": [
   "mods",
   "config",
@@ -1669,6 +1669,10 @@
    "sha256": "245ebec0b410fb1a7456bb0cd970ea015fb7c243a0f45a4d79d655dc01bb6d89",
    "size": 151764
   },
+  "mods/notebuns-lobbypass-0.4.0.jar": {
+   "sha256": "57bfb026e6071ec34d8a19bef701fd87442aa78ee24c19306d83f072b240b0f6",
+   "size": 171400
+  },
   "mods/notebuns-menu-1.4.12.jar": {
    "sha256": "48905d986005a291d2605b1db3c36b2b08a4ea9720c4ada0a82ccc0aad7a331b",
    "size": 63196
@@ -1968,9 +1972,9 @@
  "_mirror": {
   "note": "Запасной индекс. Рабочий — download.inflexus.world/cloud/index_v3.json; сюда лаунчер приходит, только если тот не ответил. Генерируется автоматически (Relay 146, gh_mirror_sync.py) — руками не править.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1796046601,
+  "source_generated": 1796088481,
   "mirror": "https://github.com/milkycloud-dev/notebuns-cdn-mirror",
-  "commit": "e5115eeb05b0335131d49c2fa5483d75ffec8c14",
-  "synced_at": "2026-11-30T13:52:59Z"
+  "commit": "5c29df77f003328f49a8316a91d784f8181293af",
+  "synced_at": "2026-12-01T01:33:30Z"
  }
 }
