@@ -1,9 +1,9 @@
 {
  "schema": 3,
- "generated": 1796431200,
+ "generated": 1796436480,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
- "base_url": "https://raw.githubusercontent.com/milkycloud-dev/notebuns-cdn-mirror/a4add8922c74c37da49e146e3d26a67a05060282/cloud/",
+ "base_url": "https://dl.inflexus.world/cloud/",
  "managed_dirs": [
   "mods",
   "config",
@@ -1883,64 +1883,14 @@
   }
  },
  "archives": {
-  "archives/assets.part01.zip": {
-   "sha256": "7fddb899d41c7bc519682d2737de79fe9d7be8acda27d0bf3edaad67bb6e1fba",
-   "size": 83216785,
+  "archives/assets.zip": {
+   "sha256": "377bab2fd8aef99d979399249e2f1431c4ee0ae37dcf751f1412894e7f5a3949",
+   "size": 746811334,
    "extract_to": ""
   },
-  "archives/assets.part02.zip": {
-   "sha256": "8a945a34475e0dc289098f38e47378914f8be66066bc21b59222c3ff69750bad",
-   "size": 82335972,
-   "extract_to": ""
-  },
-  "archives/assets.part03.zip": {
-   "sha256": "499ddddcb93396d3a935200ab8b94a24e3d4c350d1859648b41126fb56f767f2",
-   "size": 80052450,
-   "extract_to": ""
-  },
-  "archives/assets.part04.zip": {
-   "sha256": "b5d888739b0fc0b5bc40affea9ae55fd12e760fbdf6e3caa27288261598cc61f",
-   "size": 82551752,
-   "extract_to": ""
-  },
-  "archives/assets.part05.zip": {
-   "sha256": "a1b72b9028fadc57dc7d84668a3d5b77e8af8b206fb1ee68b25a82f0239299a5",
-   "size": 73801827,
-   "extract_to": ""
-  },
-  "archives/assets.part06.zip": {
-   "sha256": "36264e8dfda86d7b519815d86bc3fede784a6170aba0a576a5b87529058f45fa",
-   "size": 80662594,
-   "extract_to": ""
-  },
-  "archives/assets.part07.zip": {
-   "sha256": "3eb05d4bbc6544b23dbe2fec8dce5e65435fb9e68b623acd05809819c550353f",
-   "size": 81690962,
-   "extract_to": ""
-  },
-  "archives/assets.part08.zip": {
-   "sha256": "ccc003fc9a44ac740dffc45e1392127c2660d658d14827107cbd082b6e39bb62",
-   "size": 81925031,
-   "extract_to": ""
-  },
-  "archives/assets.part09.zip": {
-   "sha256": "fed1be64d10354fba5c7f1dce0a6c9ef54ecb9b9a8e9c52ae917f9dc183a5d5a",
-   "size": 73965749,
-   "extract_to": ""
-  },
-  "archives/assets.part10.zip": {
-   "sha256": "ae510949f5ae7eeafe805f24226266ff30d18001a538e5f00124d81c4b93dacb",
-   "size": 26307385,
-   "extract_to": ""
-  },
-  "archives/libraries.part01.zip": {
-   "sha256": "d8ab93e29aeaa5d7270755e538f1597a0d0aceb120506cf2041eff6f8320efc1",
-   "size": 75688840,
-   "extract_to": ""
-  },
-  "archives/libraries.part02.zip": {
-   "sha256": "271a137080388f7eede05582ebe1ca8a0eacbbc0adce5d890756ca52bab8df79",
-   "size": 53822668,
+  "archives/libraries.zip": {
+   "sha256": "e6d104f1ec4e2a0246988eb8c9d5fbea23947fc80ce4f5c6a01dbc2a0c805fcd",
+   "size": 129672847,
    "extract_to": ""
   },
   "archives/versions.zip": {
@@ -1970,11 +1920,10 @@
  },
  "news_url": "https://download.inflexus.world/cloud/news/news_v3.json",
  "_mirror": {
-  "note": "Запасной индекс. Рабочий — download.inflexus.world/cloud/index_v3.json; сюда лаунчер приходит, только если тот не ответил. Генерируется автоматически (Relay 146, gh_mirror_sync.py) — руками не править.",
+  "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1796431200,
-  "mirror": "https://github.com/milkycloud-dev/notebuns-cdn-mirror",
-  "commit": "a4add8922c74c37da49e146e3d26a67a05060282",
-  "synced_at": "2026-12-05T00:42:53Z"
+  "source_generated": 1796436480,
+  "mirror": "https://dl.inflexus.world/cloud/",
+  "synced_at": "2026-12-05T02:12:48Z"
  }
 }
