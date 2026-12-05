@@ -1,7 +1,7 @@
 {
  "schema": "notebuns.live.v2",
- "revision": 14,
- "generated": "2026-12-05T20:54:11Z",
+ "revision": 15,
+ "generated": "2026-12-05T21:11:43Z",
  "settings": {
   "enable_news": true,
   "launcher_bg": "https://dl.inflexus.world/assets/launcher_bg.jpg",
@@ -21,7 +21,7 @@
   "gate": "https://auth.inflexus.world",
   "news_publish": "https://api.inflexus.world/api/news/publish",
   "pics_upload": "https://api.inflexus.world/api/pics/upload",
-  "pics_public": "https://download.inflexus.world/cloud/pics_uploads"
+  "pics_public": "https://dl.inflexus.world/cloud/pics_uploads"
  },
  "mirrors": {
   "news": [
