@@ -1,11 +1,11 @@
 {
  "schema": "notebuns.live.v2",
- "revision": 13,
- "generated": "2026-12-05T02:13:37Z",
+ "revision": 14,
+ "generated": "2026-12-05T20:54:11Z",
  "settings": {
   "enable_news": true,
-  "launcher_bg": "https://download.inflexus.world/assets/launcher_bg.jpg",
-  "launcher_logo": "https://download.inflexus.world/assets/bun.png",
+  "launcher_bg": "https://dl.inflexus.world/assets/launcher_bg.jpg",
+  "launcher_logo": "https://dl.inflexus.world/assets/bun.png",
   "java_args": "-Xmx{RAM}m -Xms256m -Dfile.encoding=UTF-8",
   "server_host": "play.inflexus.world",
   "server_port": 25565,
@@ -25,31 +25,35 @@
  },
  "mirrors": {
   "news": [
+   "https://dl.inflexus.world/news-v6.json",
    "https://raw.githubusercontent.com/milkycloud-dev/melody-launcher-minecraft/main/news-v6.json",
    "https://download.inflexus.world/news-v6.json"
   ],
   "status": [
    "https://auth.inflexus.world/api/v1/server",
+   "https://dl.inflexus.world/server-status.json",
    "https://raw.githubusercontent.com/milkycloud-dev/melody-launcher-minecraft/main/server-status.json",
    "https://download.inflexus.world/server-status.json"
   ],
   "index": [
-   "https://download.inflexus.world/cloud/index_v3.json",
-   "https://dl.inflexus.world/cloud/index_v3.json"
+   "https://dl.inflexus.world/cloud/index_v3.json",
+   "https://download.inflexus.world/cloud/index_v3.json"
   ],
   "changelog": [
+   "https://dl.inflexus.world/changelog.json",
    "https://raw.githubusercontent.com/milkycloud-dev/melody-launcher-minecraft/main/changelog.json",
    "https://download.inflexus.world/changelog.json"
   ],
   "release": [
-   "https://download.inflexus.world/latest.json",
-   "https://dl.inflexus.world/latest.json"
+   "https://dl.inflexus.world/latest.json",
+   "https://download.inflexus.world/latest.json"
   ],
   "live": [
-   "https://download.inflexus.world/live.json",
-   "https://dl.inflexus.world/live.json"
+   "https://dl.inflexus.world/live.json",
+   "https://download.inflexus.world/live.json"
   ],
   "top": [
+   "https://dl.inflexus.world/stats/top.json",
    "https://download.inflexus.world/stats/top.json"
   ]
  },
@@ -65,7 +69,7 @@
  "backdrops": [
   {
    "name": "halloween-2026",
-   "image": "https://download.inflexus.world/assets/backdrops/halloween-2026.jpeg",
+   "image": "https://dl.inflexus.world/assets/backdrops/halloween-2026.jpeg",
    "position": "center"
   }
  ],
