@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "updated": "2026-11-29T05:44:03Z",
+  "updated": "2026-12-05T21:04:34Z",
   "updated_by": "MilkyDev",
   "cards": [
     {
@@ -8,7 +8,7 @@
       "kind": "square",
       "title": "Глобальное обновление версий модов",
       "text": "Ядро и все моды сервера теперь сами обновляются до новых версий с добавлением нового контента",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/6ebb9f1977b267897f509299.jpg",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/6ebb9f1977b267897f509299.jpg",
       "link": "",
       "date": "2026-11-29",
       "tag": ""
@@ -18,7 +18,7 @@
       "kind": "square",
       "title": "Серверное обновление",
       "text": "Возможность эвакуироваться с планет раз в сутки, если вы там нокнулись (не касается луны).\nТотем для срабатывания теперь держать в руке необязательно.\nМелкие исправления других найденных багов.\n\nСкриншотик от AsyaEdem",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/15d18dc85abd19a70ac9a1d2.jpg",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/15d18dc85abd19a70ac9a1d2.jpg",
       "link": "",
       "date": "2026-10-09",
       "tag": ""
@@ -28,7 +28,7 @@
       "kind": "square",
       "title": "Итоги челенджа",
       "text": "Победили: rachelnotonix и xandrasin.\nВторое место: hozuk1.\n\nПобедители уже получили свои призы. Благодарим всех за участие!",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/101f2cdb8baa7b47d1d22266.png",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/101f2cdb8baa7b47d1d22266.png",
       "link": "",
       "date": "2026-10-09",
       "tag": ""
@@ -38,7 +38,7 @@
       "kind": "square",
       "title": "Конкурс на 2000р! Космическая гонка!",
       "text": "Первый игрок, который доберётся до планеты Глаcио побеждает. Спонсоры:\nMelody_Note и команда разработчиков\n\nСроки и условия победы:\nДедлайн до воскресенья включительно\nЕсли к концу ни один игрок не ступит на поверхность Глаcио, всю награду получит тот, кто продвинулся ближе всего к цели\nКоорды месторождения нефти: 9269 63 10447",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/59fb3bfa7a52105a6d3c09e3.png",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/59fb3bfa7a52105a6d3c09e3.png",
       "link": "",
       "date": "2026-09-29",
       "tag": ""
@@ -48,7 +48,7 @@
       "kind": "square",
       "title": "Глобальное обновление v7.0",
       "text": "Покоряйте парящий The Aether, космос в Ad Astra, мрачный The Undergarden, Otherside и залы Dimensional Dungeons! В игре теперь полноценная RPG: 5 классов со спеллами, комбо Better Combat и ревайв. А ещё подняли FPS, заменили WTHIT на Jade и встроили топ в лаунчер. Подробный список изменений и файлов - читайте в Discord!",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/de738744ff21ccc00055da70.png",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/de738744ff21ccc00055da70.png",
       "link": "",
       "date": "2026-09-28",
       "tag": ""
@@ -58,7 +58,7 @@
       "kind": "square",
       "title": "Аннотация об удалении аккаунтов и построек с карты",
       "text": "Уважаемые игроки, в случае если вы не заходили на сервер 30 дн. и более, в целях сохранения чистоты карты ваш аккаунт и ваши постройки могут быть заморожены или удалены с карты. Также, при если вы не заходили на сервер более 14 дн, могут быть удалены массивные здания/механизмы/фермы, работающие вхолостую и создающие влияние на производительность сервера.",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/42d3007a208efccf780f06d7.jpg",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/42d3007a208efccf780f06d7.jpg",
       "link": "",
       "date": "2026-09-28",
       "tag": "Важно"
@@ -68,7 +68,7 @@
       "kind": "square",
       "title": "Магазин снова работает",
       "text": "Нажмите, чтобы перейти к ассортименту. Магазин дополняется",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/285e7dde912ef0ce6085f93e.jpg",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/285e7dde912ef0ce6085f93e.jpg",
       "link": "https://notebuns-mc.easydonate.ru/",
       "date": "2026-09-28",
       "tag": ""
@@ -78,7 +78,7 @@
       "kind": "square",
       "title": "Обновление серверной сборки",
       "text": "Обновлены 28 модов до новейших версий.\nОптимизации - стало больше FPS, почищен мусор. \nЗапуск игры стал быстрее вдвое. \nУбраны назойливые счетчики FPS в левом верхнем углу",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/b13ac76cbe01cf30457bb40f.png",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/b13ac76cbe01cf30457bb40f.png",
       "link": "",
       "date": "2026-09-21",
       "tag": ""
@@ -88,7 +88,7 @@
       "kind": "square",
       "title": "Таблицы лидеров",
       "text": "На сервере заработал детальный подсчёт активности. /playtime - твоё личное время, счётчик убийств и точное место в обоих рейтингах. В будущем отслеживать топ можно будет прямо на главной странице лаунчера. Подробнее в Discord!",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/fc7674b3fcea419ec1be7620.jpg",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/fc7674b3fcea419ec1be7620.jpg",
       "link": "",
       "date": "2026-09-07",
       "tag": ""
@@ -98,7 +98,7 @@
       "kind": "square",
       "title": "Расширение миров до 10500х10500",
       "text": "Все миры расширены в 3 раза. Новый простор для приключений!",
-      "image": "https://download.inflexus.world/assets/1.png",
+      "image": "https://dl.inflexus.world/assets/1.png",
       "link": "https://discord.gg/KZhbk2UeQz",
       "date": "2026-08-14",
       "tag": ""
@@ -108,7 +108,7 @@
       "kind": "square",
       "title": "Актуальные новости",
       "text": "Дорогие друзья, самые последние новости вы найдёте в дискорде проекта. Нажмите сюда для присоединения!",
-      "image": "https://download.inflexus.world/assets/2.png",
+      "image": "https://dl.inflexus.world/assets/2.png",
       "link": "https://discord.gg/KZhbk2UeQz",
       "date": "2026-07-20",
       "tag": ""
@@ -118,7 +118,7 @@
       "kind": "square",
       "title": "Открытие сервера!",
       "text": "Дорогие друзья, рады сообщить о запуске Melody Note с cinaminnie совместного Minecraft сервера!",
-      "image": "https://download.inflexus.world/cloud/pics_uploads/2e9aff976ccd04b4d6622f00.jpg",
+      "image": "https://dl.inflexus.world/cloud/pics_uploads/2e9aff976ccd04b4d6622f00.jpg",
       "link": "https://t.me/meowlody_note/12892",
       "date": "2026-07-15",
       "tag": ""
