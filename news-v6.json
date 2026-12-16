@@ -1,0 +1,27 @@
+{
+  "version": 6,
+  "updated": "2026-08-13T09:27:50Z",
+  "updated_by": "MilkyDev",
+  "cards": [
+    {
+      "id": "card-msd0zj7t",
+      "kind": "square",
+      "title": "ОТКРЫТИЕ СЕРВЕРА!",
+      "text": "Дорогие друзья, рады сообщить о запуске Melody Note с cinaminnie совместного Minecraft сервера!",
+      "image": "https://download.inflexus.world/cloud/news/images/78a59476_photo_2026-07-13_04-04-46.jpg",
+      "link": "https://t.me/meowlody_note/12892",
+      "date": "2026-07-15",
+      "tag": ""
+    },
+    {
+      "id": "card-msrablkb",
+      "kind": "square",
+      "title": "Тех. работы 13.08 весь день. Следите за статусом",
+      "text": "Зайти можно, но сервер может вести себя нестабильно: возможны лаги, внезапные перезагрузки и отключения.",
+      "image": "https://i.ibb.co/gLPCyHQ0/miguel-angel-padrinan-alba-JVSKN4-Tgx-E0-unsplash-1.jpg",
+      "link": "",
+      "date": "2026-08-13",
+      "tag": ""
+    }
+  ]
+}
