@@ -1,0 +1,57 @@
+{
+  "version": 6,
+  "updated": "2026-09-21T00:05:05Z",
+  "updated_by": "MilkyDev",
+  "cards": [
+    {
+      "id": "card-muahemom",
+      "kind": "square",
+      "title": "Обновление серверной сборки",
+      "text": "Обновлены 28 модов до новейших версий.\nОптимизации - стало больше FPS, почищен мусор. \nЗапуск игры стал быстрее вдвое. \nУбраны назойливые счетчики FPS в левом верхнем углу",
+      "image": "https://download.inflexus.world/cloud/pics_uploads/b13ac76cbe01cf30457bb40f.png",
+      "link": "",
+      "date": "2026-09-21",
+      "tag": ""
+    },
+    {
+      "id": "card-mtr9ff5q",
+      "kind": "square",
+      "title": "Таблицы лидеров",
+      "text": "На сервере заработал детальный подсчёт активности. /playtime - твоё личное время, счётчик убийств и точное место в обоих рейтингах. В будущем отслеживать топ можно будет прямо на главной странице лаунчера. Подробнее в Discord!",
+      "image": "https://download.inflexus.world/cloud/pics_uploads/fc7674b3fcea419ec1be7620.jpg",
+      "link": "",
+      "date": "2026-09-07",
+      "tag": ""
+    },
+    {
+      "id": "card-msrablkb",
+      "kind": "square",
+      "title": "Расширение миров до 10500х10500",
+      "text": "Все миры расширены в 3 раза. Новый простор для приключений!",
+      "image": "https://download.inflexus.world/assets/1.png",
+      "link": "https://discord.gg/KZhbk2UeQz",
+      "date": "2026-08-14",
+      "tag": ""
+    },
+    {
+      "id": "card-msd0zj7t",
+      "kind": "square",
+      "title": "Актуальные новости",
+      "text": "Дорогие друзья, самые последние новости вы найдёте в дискорде проекта. Нажмите сюда для присоединения!",
+      "image": "https://download.inflexus.world/assets/2.png",
+      "link": "https://discord.gg/KZhbk2UeQz",
+      "date": "2026-07-20",
+      "tag": ""
+    },
+    {
+      "id": "card-mtr9iwej",
+      "kind": "square",
+      "title": "Открытие сервера!",
+      "text": "Дорогие друзья, рады сообщить о запуске Melody Note с cinaminnie совместного Minecraft сервера!",
+      "image": "https://download.inflexus.world/cloud/pics_uploads/2e9aff976ccd04b4d6622f00.jpg",
+      "link": "https://t.me/meowlody_note/12892",
+      "date": "2026-07-15",
+      "tag": ""
+    }
+  ]
+}
