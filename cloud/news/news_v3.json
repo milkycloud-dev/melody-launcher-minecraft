@@ -1,0 +1,57 @@
+[
+ {
+  "id": "card-muahemom",
+  "type": "card",
+  "title": "Обновление серверной сборки",
+  "description": "Обновлены 28 модов до новейших версий.\nОптимизации - стало больше FPS, почищен мусор. \nЗапуск игры стал быстрее вдвое. \nУбраны назойливые счетчики FPS в левом верхнем углу",
+  "image": "https://download.inflexus.world/cloud/pics_uploads/b13ac76cbe01cf30457bb40f.png",
+  "link": "",
+  "span": "2x2",
+  "date": "2026-09-21",
+  "slides": []
+ },
+ {
+  "id": "card-mtr9ff5q",
+  "type": "card",
+  "title": "Таблицы лидеров",
+  "description": "На сервере заработал детальный подсчёт активности. /playtime - твоё личное время, счётчик убийств и точное место в обоих рейтингах. В будущем отслеживать топ можно будет прямо на главной странице лаунчера. Подробнее в Discord!",
+  "image": "https://download.inflexus.world/cloud/pics_uploads/fc7674b3fcea419ec1be7620.jpg",
+  "link": "",
+  "span": "2x2",
+  "date": "2026-09-07",
+  "slides": []
+ },
+ {
+  "id": "card-msrablkb",
+  "type": "card",
+  "title": "Расширение миров до 10500х10500",
+  "description": "Все миры расширены в 3 раза. Новый простор для приключений!",
+  "image": "https://download.inflexus.world/assets/1.png",
+  "link": "https://discord.gg/KZhbk2UeQz",
+  "span": "2x2",
+  "date": "2026-08-14",
+  "slides": []
+ },
+ {
+  "id": "card-msd0zj7t",
+  "type": "card",
+  "title": "Актуальные новости",
+  "description": "Дорогие друзья, самые последние новости вы найдёте в дискорде проекта. Нажмите сюда для присоединения!",
+  "image": "https://download.inflexus.world/assets/2.png",
+  "link": "https://discord.gg/KZhbk2UeQz",
+  "span": "2x2",
+  "date": "2026-07-20",
+  "slides": []
+ },
+ {
+  "id": "card-mtr9iwej",
+  "type": "card",
+  "title": "Открытие сервера!",
+  "description": "Дорогие друзья, рады сообщить о запуске Melody Note с cinaminnie совместного Minecraft сервера!",
+  "image": "https://download.inflexus.world/cloud/pics_uploads/2e9aff976ccd04b4d6622f00.jpg",
+  "link": "https://t.me/meowlody_note/12892",
+  "span": "2x2",
+  "date": "2026-07-15",
+  "slides": []
+ }
+]
