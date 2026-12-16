@@ -1,0 +1,10 @@
+{
+  "mode": "tech",
+  "note": "Сервер на техническом обслуживании.",
+  "state": "online",
+  "guard": true,
+  "players": 0,
+  "max": 100,
+  "mirrored_at": "2026-09-04T01:08:00Z",
+  "source": "github"
+}
