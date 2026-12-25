@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798237645,
+ "generated": 1798239202,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1914,8 +1914,8 @@
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "1e4bde9195da1bd972d56e6824779ed1eedae7306e13e2f2aaed9a9a9431b099",
-   "size": 29116250,
+   "sha256": "7f4e578d563a84074706a0221f71bfef15f6d3490200d6ac2946c7937baae27d",
+   "size": 29116289,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1925,25 +1925,25 @@
   }
  },
  "java": {
-  "version": "21.0.11",
-  "release": "21.0.11+10",
+  "version": "25.0.5.1",
+  "release": "25.0.5.1+2",
   "windows": {
-   "sha256": "be26677aaa20b39a62edcaab4c8857a8b76673b0f45abc0b6143b142b62717e4",
-   "size": 49005708,
-   "file": "java/OpenJDK21U-jre_x64_windows_hotspot_21.0.11_10.zip"
+   "sha256": "e5c371a45e7337e2f9d540e239f08484b185a30d93928b1692b1ffa3a8255240",
+   "size": 41542659,
+   "file": "java/OpenJDK25U-jre_x64_windows_hotspot_25.0.5.1_2.zip"
   },
   "linux": {
-   "sha256": "e5038aae3ca9ff670bc696496b0728dbd23d280026bad30291cb919221ecfdcb",
-   "size": 52099793,
-   "file": "java/OpenJDK21U-jre_x64_linux_hotspot_21.0.11_10.tar.gz"
+   "sha256": "2edef9e4f81ec5ee426d023336d4cfbd7b4644e99884e7a73a6a867b70b17acf",
+   "size": 61751939,
+   "file": "java/OpenJDK25U-jre_x64_linux_hotspot_25.0.5.1_2.tar.gz"
   }
  },
  "news_url": "https://download.inflexus.world/cloud/news/news_v3.json",
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798237645,
+  "source_generated": 1798239202,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T22:28:44Z"
+  "synced_at": "2026-12-25T22:54:55Z"
  }
 }
