@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1797433511,
+ "generated": 1798166891,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -55,6 +55,7 @@
   "config/deeperdarker-client.toml",
   "config/dimdungeons-client.toml",
   "config/dungeon_difficulty/",
+  "config/dynamic_fps.json",
   "config/elytra_physics-client.toml",
   "config/emojiful-client.toml",
   "config/emotecraft.json",
@@ -101,6 +102,7 @@
   "config/malum-client.toml",
   "config/modelfix-client.toml",
   "config/moonlight-client.toml",
+  "config/moreculling.toml",
   "config/neoforge-client.toml",
   "config/notenoughanimations.json",
   "config/nowheel.json",
@@ -873,6 +875,10 @@
    "sha256": "7e4115339a4e8122408fe53ac26ab96ed02098350dec85812b84e6faabf7c926",
    "size": 819
   },
+  "config/dynamic_fps.json": {
+   "sha256": "9e33f972ae561f789978f86f8ce63b1d63fd3e745827fec5cd71d593aa63807a",
+   "size": 202
+  },
   "config/elytra_physics-client.toml": {
    "sha256": "8f58985e5e8a52c56b904b96fbb89532713c5be39b3f8fecf116f81251a9ec5d",
    "size": 343
@@ -926,8 +932,8 @@
    "size": 31
   },
   "config/iris.properties": {
-   "sha256": "0159d321fd2b78383afd4757005798e43453c146a470903964112d1cfcebee7b",
-   "size": 292
+   "sha256": "c888e33f49a62f628cc1f75e953f909f5df415d3b559a13bf25ccf53f7546316",
+   "size": 293
   },
   "config/itemphysiclite-client.json": {
    "sha256": "0ed2e84e1c9b6ab06e2e0739cda61744c0481c1e30f3ba1cdfca184eee65c363",
@@ -1006,8 +1012,8 @@
    "size": 168
   },
   "config/lithium.properties": {
-   "sha256": "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be",
-   "size": 267
+   "sha256": "4e8f2e24b6fa5fd643e2b40fedacbc6d4c07d403288ee876d4ee8fe9bf58f45f",
+   "size": 87
   },
   "config/lodestone-client.toml": {
    "sha256": "c088a5e2ac97282375f0c346ced0647f0b76d09e62f0e37342b52dcba17f43c3",
@@ -1032,6 +1038,10 @@
   "config/moonlight-common.toml": {
    "sha256": "3ea5d26a74b15b7442a0ccc656a5a65d5801962edf619242152c4dfaa75e6d6e",
    "size": 960
+  },
+  "config/moreculling.toml": {
+   "sha256": "40f4f34905acd3b43dd2aaa182f44e8f6945646e1cf4ae43df45e541683ac0d5",
+   "size": 119
   },
   "config/neoforge-client.toml": {
    "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
@@ -1537,6 +1547,10 @@
    "sha256": "1db28e89e0cb76aebe9e40955d1866e8ac1779575d15c2a1e250ac804a762d05",
    "size": 24859622
   },
+  "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar": {
+   "sha256": "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e",
+   "size": 220193
+  },
   "mods/elytra_physics-neoforge-2.6.2_mc1.21.1.jar": {
    "sha256": "4ffa4d3a119f09e69030e736b05d4c7dc2f0099721c1034fd8f8ed37e5823458",
    "size": 479798
@@ -1645,6 +1659,10 @@
    "sha256": "1617ee79d44d04596d79522e339a6001f9f0478229594473d23900f1f8411da4",
    "size": 681557
   },
+  "mods/lithium-neoforge-0.15.4+mc1.21.1.jar": {
+   "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
+   "size": 774220
+  },
   "mods/lodestone-1.21.1-1.8.2.jar": {
    "sha256": "cc961af6a77391628378c1c838e521415fa895062b13def493d27234ca527f3e",
    "size": 818829
@@ -1669,6 +1687,10 @@
    "sha256": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0",
    "size": 2327347
   },
+  "mods/moreculling-neoforge-1.21.1-1.0.11.jar": {
+   "sha256": "fbde3e7f2d0489c465c6b9f1642e53b9ef9b07126b505ab0193fa8679f0466e1",
+   "size": 337255
+  },
   "mods/mru-1.0.41+1.21.1-neoforge.jar": {
    "sha256": "245ebec0b410fb1a7456bb0cd970ea015fb7c243a0f45a4d79d655dc01bb6d89",
    "size": 151764
@@ -1677,9 +1699,9 @@
    "sha256": "05373be9148ecd3128f09b033265847932305203edb136b9b4329fcc51a9ca29",
    "size": 181148
   },
-  "mods/notebuns-menu-1.4.12.jar": {
-   "sha256": "48905d986005a291d2605b1db3c36b2b08a4ea9720c4ada0a82ccc0aad7a331b",
-   "size": 63196
+  "mods/notebuns-menu-1.4.13.jar": {
+   "sha256": "f9fb7cc0b09732946a68bc7c312912d4ecece136e34b469e3d920ad08fcd0073",
+   "size": 60340
   },
   "mods/notebuns-radio-1.0.1.jar": {
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
@@ -1926,8 +1948,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1797433511,
+  "source_generated": 1798166891,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-16T15:10:01Z"
+  "synced_at": "2026-12-25T02:53:31Z"
  }
 }
