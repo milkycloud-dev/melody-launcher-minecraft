@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798239202,
+ "generated": 1798242529,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1377,10 +1377,6 @@
    "sha256": "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a",
    "size": 7096988
   },
-  "mods/Pretty Rain-1.21.1-NeoForge-1.1.4.jar": {
-   "sha256": "389d32b1a214dbe9d215a0191c5bd78738c695492bb2e0be4c02a43c4aa8dd97",
-   "size": 589641
-  },
   "mods/Searchables-neoforge-1.21.1-1.0.2.jar": {
    "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
    "size": 77326
@@ -1705,9 +1701,9 @@
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
    "size": 365498
   },
-  "mods/notebuns-veilfix-1.3.0.jar": {
-   "sha256": "d13f4d921e6f244c6947c9d16ab771d22db35c3c5a45572d14bfc3610c189309",
-   "size": 37700
+  "mods/notebuns-veilfix-1.3.1.jar": {
+   "sha256": "0008e3b71c6d54ca7a6c5dc0d6eb409a7f541d23dcb87e6ae56ccfaf1f25b401",
+   "size": 40191
   },
   "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar": {
    "sha256": "6fc7541451bb539d89eccc0cc33422182ab7955863af743230744293be73b738",
@@ -1942,8 +1938,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798239202,
+  "source_generated": 1798242529,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T22:54:55Z"
+  "synced_at": "2026-12-25T23:50:21Z"
  }
 }
