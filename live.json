@@ -1,6 +1,6 @@
 {
   "schema": "notebuns.live.v2",
-  "revision": 18,
+  "revision": 19,
   "generated": "2026-12-25T19:38:33Z",
   "settings": {
     "enable_news": true,
@@ -315,9 +315,21 @@
     "recommended_gb": 4
   },
   "java": {
-    "dir_name": "jre-21",
-    "version_line": "openjdk version \"21.0.11\" 2026-04-21 LTS",
-    "runtime_marker": "Temurin-21.0.11+10"
+    "dir_name": "jre-25",
+    "version_line": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+    "runtime_marker": "Temurin-25.0.5.1+2",
+    "windows": {
+      "file": "java/OpenJDK25U-jre_x64_windows_hotspot_25.0.5.1_2.zip",
+      "sha256": "e5c371a45e7337e2f9d540e239f08484b185a30d93928b1692b1ffa3a8255240"
+    },
+    "linux": {
+      "file": "java/OpenJDK25U-jre_x64_linux_hotspot_25.0.5.1_2.tar.gz",
+      "sha256": "2edef9e4f81ec5ee426d023336d4cfbd7b4644e99884e7a73a6a867b70b17acf"
+    },
+    "macos": {
+      "file": "java/OpenJDK25U-jre_x64_mac_hotspot_25.0.5.1_2.tar.gz",
+      "sha256": "fac7e81bba96b45cfc3381dbc8bbca6ffd129e3e30aed70493245b61dde7d639"
+    }
   },
   "sync": {
     "parallel": 16,
@@ -557,7 +569,7 @@
     "error.java_download": "Не удалось загрузить Java",
     "error.java_missing": "Не удалось найти бинарник Java после распаковки",
     "error.java_unpack": "Ошибка распаковки Java: {error}",
-    "error.java_version": "Java установлена, но вывод `java -version` не совпал с ожидаемым (Temurin-21.0.11+10)",
+    "error.java_version": "Java установлена, но вывод `java -version` не совпал с ожидаемым (Temurin-25.0.5.1+2)",
     "error.libraries": "Ошибка докачки библиотек: {error}",
     "error.maintenance": "Сервер сейчас закрыт на обслуживание. Подождите пару минут и попробуйте снова.",
     "error.migrate": "Ошибка миграции v2 на v3: {error}",
@@ -599,8 +611,8 @@
     "launch.in_progress": "Запуск уже идёт, дождитесь его окончания.",
     "launch.index": "Получение дерева файлов сервера...",
     "launch.index_cached": "Сервер сборки недоступен, запуск по проверенной копии...",
-    "launch.java_check": "Проверка Java (Temurin 21)...",
-    "launch.java_download": "Обновление Java (Temurin 21.0.11)...",
+    "launch.java_check": "Проверка Java (Temurin 25 LTS)...",
+    "launch.java_download": "Обновление Java (Temurin 25.0.5 LTS)...",
     "launch.java_unpack": "Распаковка Java...",
     "launch.libraries": "Проверка ванильных библиотек...",
     "launch.migrate": "Миграция клиента v2 на v3...",
