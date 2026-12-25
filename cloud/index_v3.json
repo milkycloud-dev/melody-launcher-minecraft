@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798220267,
+ "generated": 1798223160,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -72,6 +72,7 @@
   "config/genshinstrument-client.toml",
   "config/glowingeyes-client.toml",
   "config/glowingeyes/",
+  "config/gnetum.json",
   "config/horseman-client.toml",
   "config/immediatelyfast.json",
   "config/immersive_melodies.json",
@@ -145,6 +146,7 @@
   "config/xaero/lib/common.cfg",
   "config/xaero/lib/profiles/default.cfg",
   "config/xaero/lib/server_profiles/default.cfg",
+  "config/xaero/minimap/client.cfg",
   "config/xaero/minimap/profiles/default.cfg",
   "config/xaero/minimap/profiles/info_display_config/default.cfg.txt",
   "config/xaero/world-map/client.cfg",
@@ -178,6 +180,10 @@
   "config/aero_cam_sync-client.toml": {
    "sha256": "fa7d80f49aad852bc4e22c1184273fd55ce0b6fc6b3ad7642f25ebe0c469dfc0",
    "size": 3563
+  },
+  "config/aether-client.toml": {
+   "sha256": "1eb44b8a4ebc37ceee3bcf09a55f0a4757328df30c8be3eacab5162709be54c9",
+   "size": 3611
   },
   "config/alexsmobs-common.toml": {
    "sha256": "d0a4f5d703e0e9756314bc97e7be72e8066702bd5294bd7e599a253def5f9023",
@@ -548,8 +554,8 @@
    "size": 397
   },
   "config/amendments-client.toml": {
-   "sha256": "d0424e02e44bdb3dd4af1ce8ee1173fe4c2d09e7e04f220acc4cb6329757de52",
-   "size": 4774
+   "sha256": "759c71fb2b089f5ee23173e75d7ac849d64da7a89b2bf69db48f714d5fcebf68",
+   "size": 5673
   },
   "config/amendments-common.toml": {
    "sha256": "88a7589f5f621ab65ccf7445b1553206390ae7e89a99d04e129fdd195bb40feb",
@@ -796,8 +802,8 @@
    "size": 4901
   },
   "config/bclib/client.json": {
-   "sha256": "1392405f89478d424d78efc0dca76f81827efa345d1226372b1519051b52828e",
-   "size": 217
+   "sha256": "213260b00ce586c020382e7929f262e831b90e8fd36e4b33839c5c84edddbed3",
+   "size": 219
   },
   "config/bclib/main.json": {
    "sha256": "0fd7bb5fcc6e1bfdebb34956a9b111b0f9c7ea51540b857c776c5130a0eb588c",
@@ -812,8 +818,8 @@
    "size": 797
   },
   "config/betterend/client.json": {
-   "sha256": "84020bb6f9605237c7fe1956738d831c82448e5537a79f686c873e054e9b6e5c",
-   "size": 172
+   "sha256": "9723690a798c7794e1e22cb3de89bd35c6087fa46bb946ea88f39672506ce1de",
+   "size": 174
   },
   "config/betterend/generator.json": {
    "sha256": "5b5d52c94c011227fce80ec6d49942cb28619f58c08ee6a94b3cb3009754d6f8",
@@ -844,8 +850,8 @@
    "size": 662
   },
   "config/create-client.toml": {
-   "sha256": "1294948463b268551548b987c80e1b1fe63f5974ce1dd7de2a8954fa59d1d7c3",
-   "size": 4795
+   "sha256": "c990731511232546d7b6ce3234356d7f4ded34db5f287fec455c9af0d894483c",
+   "size": 4648
   },
   "config/create-common.toml": {
    "sha256": "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140",
@@ -892,8 +898,8 @@
    "size": 829
   },
   "config/entityculling.json": {
-   "sha256": "e92e6772c4b6ec28b9c179c80831d56d11fc65064591424a120133d397b2ab49",
-   "size": 2228
+   "sha256": "f526ef5491832283afa8fc74c3aa3ade5abbf4dec5067cf523dc018ca434b5c1",
+   "size": 2246
   },
   "config/farm_and_charm-common.toml": {
    "sha256": "da28fa1644961041bdcf36405f79b7cd40eee9bd37af07fdc3cf39c1525dd040",
@@ -908,8 +914,8 @@
    "size": 3817
   },
   "config/flywheel-client.toml": {
-   "sha256": "9a8019a2819cf8f27a30c0788b458ed7e9b6d749faea23d8feafa0424c4bb568",
-   "size": 623
+   "sha256": "c5032ac85039040f56c87ed7711d311ee2906c4ab1072a2c9dc5cf1a40d169a8",
+   "size": 634
   },
   "config/fml.toml": {
    "sha256": "990837d6f3bdd57f21c5bb7e566ed9ea50995c75c1e116d01d8bb41c854f5379",
@@ -918,6 +924,10 @@
   "config/fog/config.json": {
    "sha256": "4efd4e12a2e11d564458eb2b4bd4fbb81b2f451e87487577041353b7fa34ca9a",
    "size": 916
+  },
+  "config/gnetum.json": {
+   "sha256": "c83e569d1563a62ea086e5fc182eac0843dd704b33cee415f94ff7276faa38a2",
+   "size": 184
   },
   "config/horseman-client.toml": {
    "sha256": "7f0ed7c16f3403958ceb089b233a8add81581c65fe033b26d8d012bb176d374e",
@@ -1020,12 +1030,12 @@
    "size": 87
   },
   "config/lodestone-client.toml": {
-   "sha256": "c088a5e2ac97282375f0c346ced0647f0b76d09e62f0e37342b52dcba17f43c3",
-   "size": 925
+   "sha256": "4439b4b76955b8007866f01f6c91b2c5a05cbee8920b13f3013dd7204d2735ce",
+   "size": 904
   },
   "config/malum-client.toml": {
-   "sha256": "2218854e9912e1c46d070ea3f55d258083642cac9b91499a79383a22c3ea28b9",
-   "size": 977
+   "sha256": "b536eda360a3b87c60a67be5975e2f6c37f932b2af3149916c6d56790e58210b",
+   "size": 978
   },
   "config/malum-common.toml": {
    "sha256": "f78da01f7483cc27817cfa5d4124ea59d9ecc91c65a53f21d6750c05f333d2b8",
@@ -1036,20 +1046,20 @@
    "size": 1383
   },
   "config/modernfix-mixins.properties": {
-   "sha256": "db70660c624ea97aefa00b8bd66e9dba2ea12e1aca4d7b95fc3fa2a56fb16273",
-   "size": 25267
+   "sha256": "40b248b18cfb2e5f248162b5f94092d4b7e25f91fe099e38a353512347866692",
+   "size": 25265
   },
   "config/moonlight-client.toml": {
-   "sha256": "3f252fefef0345f9aa8a8d3b7eff02f045b8bf565329eeba9ec50c7989a63457",
-   "size": 1283
+   "sha256": "3a179e6ea74259a06fea72469548986b2f124cba774d7569dad86536cda2c920",
+   "size": 2288
   },
   "config/moonlight-common.toml": {
    "sha256": "3ea5d26a74b15b7442a0ccc656a5a65d5801962edf619242152c4dfaa75e6d6e",
    "size": 960
   },
   "config/moreculling.toml": {
-   "sha256": "a23e74e7df94693945b3baefd7d15870053b630d6f865c09df15198a95fad0f7",
-   "size": 250
+   "sha256": "d856db0916fcb0fd446721939af12c1867a22baea2f441c1f1e66c7070a11a5d",
+   "size": 698
   },
   "config/neoforge-client.toml": {
    "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
@@ -1067,6 +1077,10 @@
    "sha256": "a2d22cc7d19765757c890486eda58fcd7bbfa1501cda91a94297ec40c61db9bc",
    "size": 3303
   },
+  "config/nowheel.json": {
+   "sha256": "cb344ebfb188c156f734465474b54ce114e809a2fcba6b5d2e868ae4da0ce0a1",
+   "size": 113
+  },
   "config/particlerain.json": {
    "sha256": "33f77174d1a0ce97be6f582d576e6d93bedc3c091066e077f6eb25252d7f2f8f",
    "size": 14266
@@ -1074,6 +1088,10 @@
   "config/ponder-client.toml": {
    "sha256": "55affffe67e84dfe11e590769e235aee999b77f9484a3adf7ee8247a9f3d35ba",
    "size": 635
+  },
+  "config/presencefootsteps/userconfig.json": {
+   "sha256": "8416b919712fdf4568b66ef9060c631ae8c329309d186861d41b13099a5636df",
+   "size": 410
   },
   "config/prettyrain-client.toml": {
    "sha256": "43f82b5a6640abbd07aaf5dc8d90f2f5c50fc81134ddb521c5348d761b893642",
@@ -1092,8 +1110,8 @@
    "size": 73
   },
   "config/sable-client.toml": {
-   "sha256": "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4",
-   "size": 946
+   "sha256": "f91f6fb2489d5670d8f8a65bde0cdeffec923d68aa65d57c66ad933bc62c5d4c",
+   "size": 927
   },
   "config/sable-common.toml": {
    "sha256": "43d5cdfc1997a8aaabfc301e746b773319999d348661a1a7a04b37a70fda93c1",
@@ -1116,8 +1134,8 @@
    "size": 497
   },
   "config/sodium-extra-options.json": {
-   "sha256": "f614f1e1ebf5e598068f456ec333e6417b9836ffbc94e386aa0a434319734da9",
-   "size": 1486
+   "sha256": "1aff74d0132d76156eccf5ede1d67808e3cab90dfa17a0230483906041f68a3e",
+   "size": 2176
   },
   "config/sodium-extra.properties": {
    "sha256": "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70",
@@ -1132,8 +1150,12 @@
    "size": 258
   },
   "config/sodium-options.json": {
-   "sha256": "d108dd7708a67a598062a839116af8f0086bad207c85c3eea9957158eccadeef",
-   "size": 759
+   "sha256": "8e1ac69237a2163ef88630fd5f62053560e0c587cd070cdacb4d0d623ade7908",
+   "size": 757
+  },
+  "config/spell_engine/client.json5": {
+   "sha256": "47c51dc51804572458240ebe0edad864432aedc41cf939e90fe2e3fb1cdcf37f",
+   "size": 864
   },
   "config/starcatcher-client.toml": {
    "sha256": "addca78a16d0cf56b1bb3fd65f63a1b2fda7565717cf27dfcc910ac5d456cbbc",
@@ -1144,8 +1166,8 @@
    "size": 1518
   },
   "config/supplementaries-client.toml": {
-   "sha256": "aa410897a93c0e633d1043c2ecfeb69b29c5505c212c36e5d419afafa8c612d5",
-   "size": 9365
+   "sha256": "7b1494a2b2a868ccfb27307cc90cd71988f22a25186a9b34302f179bf97a439d",
+   "size": 8862
   },
   "config/supplementaries-common.toml": {
    "sha256": "a48da8764203295bd43b0c6803dc5054f8838e672fcea5ee30448b8720670ad5",
@@ -1176,12 +1198,16 @@
    "size": 47
   },
   "config/twilightforest-client.toml": {
-   "sha256": "ea444ad32634a205d0618e864a04d85edcd393dc8083d59c053d738bc48b537c",
-   "size": 2997
+   "sha256": "4482cd02a5809477f4a66d286402d9798252ded5bbfc9ab1c99c7598cc74b280",
+   "size": 2944
   },
   "config/twilightforest-common.toml": {
    "sha256": "0d549a05737b751577752292e1dc8affc5dbe0b5f2592ba08e5de2ee5753b6a7",
    "size": 9324
+  },
+  "config/undergarden-client.toml": {
+   "sha256": "b7e5651e959fe6b95f7f6c862a87285da3acc49c85d5d9345596ae9cbc3dc6b3",
+   "size": 384
   },
   "config/vinery.toml": {
    "sha256": "3ae247e7924e5b63a4d2bd0a4849e0656ba478a07c00146127c335c9001a965d",
@@ -1224,12 +1250,12 @@
    "size": 138
   },
   "config/wover/client.json": {
-   "sha256": "bd3c00b1d6920bfeaafdb09669e02312dfdb74fdfb893b54b2aa04b58783a210",
-   "size": 310
+   "sha256": "e1802800fcd2eaa88efa234d9992c810ec5e8fdfd02a4c88ac8372614ef40239",
+   "size": 312
   },
   "config/wover/main.json": {
-   "sha256": "8bcbb3660deec6714d284bd2796f672b0b1d77bb1419b28edbf8d7c72a99b931",
-   "size": 158
+   "sha256": "79ebc8f35b31099b90df6be6bbfbae970edff60c7d58a4f815f0e5327029c91a",
+   "size": 160
   },
   "config/xaero/lib/client.cfg": {
    "sha256": "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336",
@@ -1247,25 +1273,29 @@
    "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
    "size": 75
   },
+  "config/xaero/minimap/client.cfg": {
+   "sha256": "80c77d2c2882d29b5ae19be7588b19fd6e9ef6ef1a9b66feda121bde76943263",
+   "size": 236
+  },
   "config/xaero/minimap/profiles/default.cfg": {
-   "sha256": "231f8f74de5b07602bbf92a5ff701dd09b369ead479a90ac43fd3031020c24eb",
-   "size": 3922
+   "sha256": "3260b6dd94120b7cac90e256d7262377b7f9ac29d8efffcdf01e31e0213756d3",
+   "size": 3925
   },
   "config/xaero/minimap/profiles/info_display_config/default.cfg.txt": {
    "sha256": "184e654fa1fc8ad09943c97c4e65ab78acb5b3cfca22417a831513d1b6d9bbc6",
    "size": 684
   },
   "config/xaero/world-map/client.cfg": {
-   "sha256": "deece0fe0d29f2203a9699143a6209c451e91d7ecb799489c328b0d0fa31a90d",
-   "size": 466
+   "sha256": "e7516bd8be8ea6745d09397547ef83a956bbc27c663dfc89c23a082e65dae9e5",
+   "size": 521
   },
   "config/xaero/world-map/common.cfg": {
    "sha256": "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d",
    "size": 141
   },
   "config/xaero/world-map/profiles/default.cfg": {
-   "sha256": "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5",
-   "size": 1379
+   "sha256": "b21627688a529d5d5bef02feec7c2218ae5bd5667e0c1d93deddcc604d6bbbd5",
+   "size": 1620
   },
   "config/xaero/world-map/server_profiles/default.cfg": {
    "sha256": "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a",
@@ -1659,6 +1689,10 @@
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
    "size": 365498
   },
+  "mods/notebuns-veilfix-1.0.2.jar": {
+   "sha256": "5f7526110727b07ce2f47333b80dfc47f1af51caa0d84abfabedba35874d4ae1",
+   "size": 15089
+  },
   "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar": {
    "sha256": "6fc7541451bb539d89eccc0cc33422182ab7955863af743230744293be73b738",
    "size": 1870785
@@ -1731,9 +1765,9 @@
    "sha256": "51fee4d0f16ddb705c8cac116050834c74f5dc05f695dcf203689bad72cd6ba6",
    "size": 329875
   },
-  "mods/sable-neoforge-1.21.1-2.0.6.jar": {
-   "sha256": "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2",
-   "size": 12986135
+  "mods/sable-neoforge-1.21.1-2.0.7.jar": {
+   "sha256": "ab8727c58c190263d93c7b2b1f0e2fb0a541a1905ad3b3e999a5c254ee2b7716",
+   "size": 13035732
   },
   "mods/shield_api-neoforge-2.2.0.jar": {
    "sha256": "adbd8facfcaf318956d670ff3f0341c0d8e15e136ae9c00749a255e25a9c0194",
@@ -1751,13 +1785,13 @@
    "sha256": "ba10444a9ad39e84976b731a1048ee97ab16f378a1a0e71f4a3f3f817f774bd8",
    "size": 1905793
   },
-  "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar": {
-   "sha256": "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf",
-   "size": 483373
+  "mods/sodium-extra-neoforge-0.9.7+mc1.21.1.jar": {
+   "sha256": "87813933edd3779fbce43784e855f464586ae876d3984290a106eb11dbdf41b8",
+   "size": 483383
   },
-  "mods/sodium-neoforge-0.8.13+mc1.21.1.jar": {
-   "sha256": "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d",
-   "size": 1292934
+  "mods/sodium-neoforge-0.8.15+mc1.21.1.jar": {
+   "sha256": "2cb5842101f43d21ebeaa03dc0cf3cd5c88e3893306d00431f276ddfa599bb9a",
+   "size": 1298426
   },
   "mods/sodium_translations-8.12.0-neoforge.jar": {
    "sha256": "50810a13fac3bbb64b2ad77849b7755627e1042c3573aa8fbc8189e7d2735d5e",
@@ -1802,6 +1836,10 @@
   "mods/twilightforest-1.21.1-4.8.3345-universal.jar": {
    "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
    "size": 27154121
+  },
+  "mods/veil-neoforge-1.21.1-4.6.1.jar": {
+   "sha256": "9c36694ac7be03a99a13a24c1fc5bfcfd892c9a0052445b942fea07c1e204ca0",
+   "size": 3414729
   },
   "mods/voicechat-neoforge-1.21.1-2.6.28.jar": {
    "sha256": "319791595a51cc2d2b228cf7990532e563b364aae6536d8252399538924057ba",
@@ -1888,8 +1926,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798220267,
+  "source_generated": 1798223160,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T17:39:26Z"
+  "synced_at": "2026-12-25T18:27:48Z"
  }
 }
