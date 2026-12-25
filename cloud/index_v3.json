@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798216712,
+ "generated": 1798218305,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -119,6 +119,7 @@
   "config/prettyrain-client.toml",
   "config/punchy/",
   "config/respackopts/_respackopts.conf",
+  "config/rrls.toml",
   "config/sable-client.toml",
   "config/seamless_loading_screen.json",
   "config/selling_bin-client.toml",
@@ -879,8 +880,8 @@
    "size": 819
   },
   "config/dynamic_fps.json": {
-   "sha256": "9e33f972ae561f789978f86f8ce63b1d63fd3e745827fec5cd71d593aa63807a",
-   "size": 202
+   "sha256": "802bf9d87bf8c4bad4edd388991b1dc3e88d6bb1680044efae5aad9a42cc6e61",
+   "size": 326
   },
   "config/elytra_physics-client.toml": {
    "sha256": "8f58985e5e8a52c56b904b96fbb89532713c5be39b3f8fecf116f81251a9ec5d",
@@ -911,8 +912,8 @@
    "size": 623
   },
   "config/fml.toml": {
-   "sha256": "3b9e3ca71fcf78e2c637573501971629355abb59ab390149c954520ca28c1a61",
-   "size": 1552
+   "sha256": "990837d6f3bdd57f21c5bb7e566ed9ea50995c75c1e116d01d8bb41c854f5379",
+   "size": 1520
   },
   "config/fog/config.json": {
    "sha256": "4efd4e12a2e11d564458eb2b4bd4fbb81b2f451e87487577041353b7fa34ca9a",
@@ -1034,6 +1035,10 @@
    "sha256": "ae36e7199d4138e363e1565fbb8059984ca0b4f037a3cda7cfc4c15443862db0",
    "size": 1383
   },
+  "config/modernfix-mixins.properties": {
+   "sha256": "db70660c624ea97aefa00b8bd66e9dba2ea12e1aca4d7b95fc3fa2a56fb16273",
+   "size": 25267
+  },
   "config/moonlight-client.toml": {
    "sha256": "3f252fefef0345f9aa8a8d3b7eff02f045b8bf565329eeba9ec50c7989a63457",
    "size": 1283
@@ -1043,8 +1048,8 @@
    "size": 960
   },
   "config/moreculling.toml": {
-   "sha256": "40f4f34905acd3b43dd2aaa182f44e8f6945646e1cf4ae43df45e541683ac0d5",
-   "size": 119
+   "sha256": "a23e74e7df94693945b3baefd7d15870053b630d6f865c09df15198a95fad0f7",
+   "size": 250
   },
   "config/neoforge-client.toml": {
    "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0",
@@ -1081,6 +1086,10 @@
   "config/respackopts/_respackopts.conf": {
    "sha256": "8e42c76481421e2b3f3c83481e3920319b78b69c6c987e02e4c52bc7ea4e1be4",
    "size": 456
+  },
+  "config/rrls.toml": {
+   "sha256": "f1ba18775450707d5898eea510b00d2f9c9d3ec2ff69ee2e6b715962773c9b63",
+   "size": 73
   },
   "config/sable-client.toml": {
    "sha256": "5f816a5d7d32cc56ff3f26e3adbb25c6bfea6d81aba088cca9e00d42d73753e4",
@@ -1123,8 +1132,8 @@
    "size": 258
   },
   "config/sodium-options.json": {
-   "sha256": "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f",
-   "size": 762
+   "sha256": "d108dd7708a67a598062a839116af8f0086bad207c85c3eea9957158eccadeef",
+   "size": 759
   },
   "config/starcatcher-client.toml": {
    "sha256": "addca78a16d0cf56b1bb3fd65f63a1b2fda7565717cf27dfcc910ac5d456cbbc",
@@ -1282,6 +1291,10 @@
    "sha256": "f276156fe480079f6ba56ec2315ab7f6b41a2c77215b83e34e686b0a06028456",
    "size": 126563
   },
+  "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar": {
+   "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+   "size": 122050
+  },
   "mods/BetterAnimationsCollection-v21.1.1-1.21.1-NeoForge.jar": {
    "sha256": "24098c81fb0e94d0bab9c4b33b6f776eb7da8320d7647d2c1a6429699a453154",
    "size": 191292
@@ -1406,10 +1419,6 @@
    "sha256": "352d8d9752d9a3ca66a976535d28d622d21b8a1ec58d1876a3f34dbda6eb3253",
    "size": 1212703
   },
-  "mods/anvianslib-neoforge-1.21-1.4.2.jar": {
-   "sha256": "7bc8e8204699c08870ae022e7a7356ee872adf4e0a56d29d5be82ea3f22922b7",
-   "size": 29731
-  },
   "mods/appleskin-neoforge-mc1.21-3.0.9.jar": {
    "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
    "size": 75804
@@ -1438,10 +1447,6 @@
    "sha256": "b2b20f3d44e824071284c14de3f4d3323d420e1c450040b339a5c37d2c382ad4",
    "size": 19809
   },
-  "mods/badpackets-neo-0.8.2.jar": {
-   "sha256": "6e97bf8c2a66df484e8c100a1fc1b615b8beac70ec44f4c3bc07bb672dcd54c6",
-   "size": 54641
-  },
   "mods/balm-neoforge-1.21.1-21.0.66.jar": {
    "sha256": "6be660e1f6d169553bf44f66d4f78bb9e96a1d66ce108d9608819e3ce6bfba34",
    "size": 783793
@@ -1453,6 +1458,10 @@
   "mods/beautify-neoforge-1.21.1-2.0.2.jar": {
    "sha256": "30fe272345eb016408d9144a7d33795a8bff0f33f68d9ab71805d0088b818f26",
    "size": 932199
+  },
+  "mods/betterbiomeblend-neoforge-1.21.1-1.4.2.jar": {
+   "sha256": "1f1b92fbdbe293844fbcdc31e2dfffb3df0a97127a0ac170e477fc192dd9a280",
+   "size": 241887
   },
   "mods/bettercombat-neoforge-2.4.0+1.21.1.jar": {
    "sha256": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a",
@@ -1578,6 +1587,10 @@
    "sha256": "f6f282836576fbda6075ca3ea57e09f89d30ab8cd90400a2f47f20c73b10e92f",
    "size": 29425
   },
+  "mods/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar": {
+   "sha256": "c2511089c3327f569022d34ef0ce9194656a2bc8cbe22b5bb209136d612a1738",
+   "size": 10412
+  },
   "mods/ferritecore-7.0.3-neoforge.jar": {
    "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
    "size": 121559
@@ -1598,9 +1611,9 @@
    "sha256": "d23bb39ef38ddd0b7821d4fd531de915cd1e31a3e76ff416e162cb7bbaadefe7",
    "size": 7111706
   },
-  "mods/gnetum-3.3.6.jar": {
-   "sha256": "19471108f3c2d799831ee52bc9d04d99cf745f0c1699b992ee981508befb583b",
-   "size": 120726
+  "mods/gnetum-3.3.7.jar": {
+   "sha256": "dc5972c634fa29fbc71a043ada8aa5d047692ee968356d350b99a3e6391ae61d",
+   "size": 120890
   },
   "mods/handcrafted-neoforge-1.21.1-4.0.3.jar": {
    "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
@@ -1630,10 +1643,6 @@
    "sha256": "7f8d4ffab55a981607fd3b27dfe6c08d8bea43a8ab3c31afbdcba27a6765ceaa",
    "size": 628210
   },
-  "mods/kotlinforforge-5.12.0-all.jar": {
-   "sha256": "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139",
-   "size": 7279264
-  },
   "mods/lambdynamiclights-4.8.11+1.21.1.jar": {
    "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
    "size": 2023375
@@ -1658,10 +1667,6 @@
    "sha256": "7e5e4e901a599a499bd510490ec12e72e8547e53b61790778fa7848852c451ec",
    "size": 2570708
   },
-  "mods/libjf-3.17.7+forge.jar": {
-   "sha256": "1617ee79d44d04596d79522e339a6001f9f0478229594473d23900f1f8411da4",
-   "size": 681557
-  },
   "mods/lithium-neoforge-0.15.4+mc1.21.1.jar": {
    "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
    "size": 774220
@@ -1682,9 +1687,9 @@
    "sha256": "ee774b72135450ef9db1c7a75837304f30d05c3541e3a348c4f5769ab0f04912",
    "size": 47035
   },
-  "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar": {
-   "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
-   "size": 614138
+  "mods/modernfix-neoforge-5.29.1+mc1.21.1.jar": {
+   "sha256": "494c010b67e0b9dc9f37b0ba648d2898c14ee1b155ebda54bd4a8509e7c0bbfa",
+   "size": 633064
   },
   "mods/moonlight-1.21.1-3.8.3-neoforge.jar": {
    "sha256": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0",
@@ -1697,6 +1702,10 @@
   "mods/mru-1.0.41+1.21.1-neoforge.jar": {
    "sha256": "245ebec0b410fb1a7456bb0cd970ea015fb7c243a0f45a4d79d655dc01bb6d89",
    "size": 151764
+  },
+  "mods/no-telemetry-1.10.0.jar": {
+   "sha256": "8e9086fefd2ef7d65d31946a91b9414a23cd1b777bbab08855039b130f0b8b2c",
+   "size": 96316
   },
   "mods/notebuns-lobbypass-0.4.3-rc3.jar": {
    "sha256": "05373be9148ecd3128f09b033265847932305203edb136b9b4329fcc51a9ca29",
@@ -1774,13 +1783,13 @@
    "sha256": "5e36f2c69de008dc5795f730c84ab767688f15c810944b585485349a0c911261",
    "size": 484332
   },
-  "mods/respackopts-4.14.0+1.21.1.forge.4.jar": {
-   "sha256": "e5c505097ddac82abf351808473f8fb4c8eb24f3a7cf1e6333644f708b4dbc65",
-   "size": 573434
-  },
   "mods/rogues-neoforge-3.1.3+1.21.1.jar": {
    "sha256": "676efe0bd4ea9bef5d9aa4dfe28e28515d56f6c69f6d81cc7a3ef01b8ee17f59",
    "size": 1751945
+  },
+  "mods/rrls-5.0.11+mc1.21.1-forge.jar": {
+   "sha256": "c8341f82ea582a624a2b27b6401bb7dadb64c28535eebc9beb8f9850e29904be",
+   "size": 180458
   },
   "mods/runes-neoforge-1.3.2+1.21.1.jar": {
    "sha256": "51fee4d0f16ddb705c8cac116050834c74f5dc05f695dcf203689bad72cd6ba6",
@@ -1923,8 +1932,8 @@
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "264c7b40afe6f65af84a797e7fc55ab1ec0a31291964d7fb40da30446ba0e64d",
-   "size": 33938333,
+   "sha256": "d1fb770e30e80c817c799205c611f3530af1c5ed3888b784500af8cda0d14d78",
+   "size": 33938396,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1951,8 +1960,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798216712,
+  "source_generated": 1798218305,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T16:40:13Z"
+  "synced_at": "2026-12-25T17:06:32Z"
  }
 }
