@@ -1,7 +1,7 @@
 {
  "schema": "notebuns.live.v2",
- "revision": 15,
- "generated": "2026-12-05T21:11:43Z",
+ "revision": 16,
+ "generated": "2026-12-25T17:05:01Z",
  "settings": {
   "enable_news": true,
   "launcher_bg": "https://dl.inflexus.world/assets/launcher_bg.jpg",
@@ -240,7 +240,7 @@
   "nick_min": 3,
   "nick_max": 16,
   "nick_chars": "A-Za-z0-9_",
-  "after_start": "keep",
+  "after_start": "minimize",
   "show_after_exit": true,
   "start_maximized": false,
   "force_verify_id": ""
@@ -248,10 +248,10 @@
  "memory": {
   "min_mb": 3584,
   "max_mb": 12288,
-  "default_mb": 5120,
+  "default_mb": 4096,
   "high_system_mb": 16384,
   "high_system_default_mb": 6144,
-  "optimal_min_mb": 6144,
+  "optimal_min_mb": 4608,
   "optimal_max_mb": 8192,
   "steps": [
    4096,
@@ -300,8 +300,8 @@
    12288
   ],
   "secret_clicks": 8,
-  "critical_below_mb": 5120,
-  "recommended_gb": 5
+  "critical_below_mb": 4096,
+  "recommended_gb": 4
  },
  "java": {
   "dir_name": "jre-21",
