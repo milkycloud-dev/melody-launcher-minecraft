@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798166891,
+ "generated": 1798216712,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -60,6 +60,7 @@
   "config/emojiful-client.toml",
   "config/emotecraft.json",
   "config/emotecraft_emote_map.json",
+  "config/entityculling.json",
   "config/evenmoreinstruments-client.toml",
   "config/fallingleaves-client.toml",
   "config/fancytabsections-client.toml",
@@ -67,6 +68,7 @@
   "config/farsight.json",
   "config/farsight_view.json",
   "config/flywheel-client.toml",
+  "config/fog/config.json",
   "config/genshinstrument-client.toml",
   "config/glowingeyes-client.toml",
   "config/glowingeyes/",
@@ -93,6 +95,7 @@
   "config/jei/world/local/New_World__2/lookupHistory.json",
   "config/jei/world/local/New_World__3/bookmarks.json",
   "config/jei/world/local/New_World__3/lookupHistory.json",
+  "config/lambdynlights.toml",
   "config/libjf_config_core_v2.json5",
   "config/libjf_translate_v1.json5",
   "config/libjf_web_v1.json5",
@@ -992,8 +995,8 @@
    "size": 122
   },
   "config/lambdynlights.toml": {
-   "sha256": "5a1e291dd9ac7068ee9ad6482d620b1fe3457ff5ebd8582838ce1b7d6f0ffe98",
-   "size": 14688
+   "sha256": "f342812758131766707cd671ab0d22602d927b47bacdaf362d8f04eafb57879a",
+   "size": 14686
   },
   "config/libjf_config_core_v2.json5": {
    "sha256": "fd865b43fb98266a3e8cb90ed6cdf2c18ed5f488e17f6844c051802cdc719e6c",
@@ -1896,8 +1899,8 @@
    "size": 1118651
   },
   "options.txt": {
-   "sha256": "599c668829717430cd6bb6ba9679443ea8b4a0a97d39c13edbaef3158b3c4ada",
-   "size": 8111
+   "sha256": "3fdb4c166e255c3ea8684783d3419cce4c4eb4414e33998f07ef8231cc8d1b3f",
+   "size": 7935
   },
   "servers.dat": {
    "sha256": "d0484386717c8be4c2e27302cfdb5297ca48c2bf7cb8e44cf61dcb8cbe7e2d9b",
@@ -1948,8 +1951,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798166891,
+  "source_generated": 1798216712,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T02:53:31Z"
+  "synced_at": "2026-12-25T16:40:13Z"
  }
 }
