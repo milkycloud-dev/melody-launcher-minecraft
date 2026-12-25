@@ -1,11 +1,11 @@
 {
  "schema": "notebuns.live.v2",
- "revision": 16,
- "generated": "2026-12-25T17:05:01Z",
+ "revision": 17,
+ "generated": "2026-12-25T19:38:33Z",
  "settings": {
-  "enable_news": true,
-  "launcher_bg": "https://dl.inflexus.world/assets/launcher_bg.jpg",
-  "launcher_logo": "https://dl.inflexus.world/assets/bun.png",
+  "enable_news": false,
+  "launcher_bg": "https://dl.inflexus.world/assets/backdrops/christmas-2026.jpg",
+  "launcher_logo": "https://dl.inflexus.world/assets/notebuns-site-icon.png",
   "java_args": "-Xmx{RAM}m -Xms256m -Dfile.encoding=UTF-8",
   "server_host": "play.inflexus.world",
   "server_port": 25565,
@@ -68,38 +68,48 @@
  },
  "backdrops": [
   {
-   "name": "halloween-2026",
-   "image": "https://dl.inflexus.world/assets/backdrops/halloween-2026.jpeg",
+   "name": "christmas-2026",
+   "image": "https://dl.inflexus.world/assets/backdrops/christmas-2026.jpg",
    "position": "center"
   }
  ],
  "decor": {
   "splash": {
-   "enabled": false,
-   "sprite": "pumpkin",
-   "count": 26
+   "enabled": true,
+   "sprite": "https://dl.inflexus.world/assets/decor/snowflake.png",
+   "count": 28
   },
   "play_button": {
-   "enabled": false,
-   "sprite": "pumpkin",
+   "enabled": true,
+   "sprite": "https://dl.inflexus.world/assets/decor/snowflake.png",
    "count": 4
   },
   "click_burst": {
-   "enabled": false,
-   "sprite": "pumpkin",
-   "count": 60
+   "enabled": true,
+   "sprite": "https://dl.inflexus.world/assets/decor/snowflake.png",
+   "count": 50
   }
  },
- "theme": {},
+ "theme": {
+  "--sky-400": "#7dd3fc",
+  "--sky-500": "#38bdf8",
+  "--action-primary": "#7dd3fc",
+  "--action-primary-press": "#38bdf8",
+  "--action-primary-soft": "rgba(125, 211, 252, 0.18)",
+  "--action-primary-soft-hover": "rgba(125, 211, 252, 0.28)",
+  "--border-primary": "rgba(125, 211, 252, 0.35)",
+  "--border-primary-hover": "rgba(125, 211, 252, 0.65)",
+  "--focus-ring": "rgba(125, 211, 252, 0.55)"
+ },
  "colors": {
   "play_button": {
    "pulse": true,
-   "accent": "",
+   "accent": "#7dd3fc",
    "idle": {
-    "background": "",
-    "border": "",
-    "text": "",
-    "glow": ""
+    "background": "rgba(185, 28, 28, 0.88)",
+    "border": "rgba(252, 211, 77, 0.55)",
+    "text": "#ffffff",
+    "glow": "rgba(239, 68, 68, 0.38)"
    },
    "launched": {
     "background": "",
@@ -119,7 +129,7 @@
     "text": "",
     "glow": ""
    },
-   "progress": "",
+   "progress": "#7dd3fc",
    "hint": {
     "normal": "",
     "launched": "",
@@ -136,7 +146,8 @@
  "layout": {
   "sidebar": [
    {
-    "id": "news"
+    "id": "news",
+    "visible": false
    },
    {
     "id": "shop"
@@ -172,7 +183,7 @@
    "title": true,
    "collapse": true
   },
-  "news_toggle": true,
+  "news_toggle": false,
   "editor_button": true,
   "dock_hint": true
  },
@@ -215,7 +226,7 @@
    "offline_notice": true,
    "updated_toast": true,
    "access_notice": true,
-   "anticheat_modal": true,
+   "anticheat_modal": false,
    "kick_modal": true,
    "ban_modal": true,
    "crash_dialog": true
@@ -309,15 +320,15 @@
   "runtime_marker": "Temurin-21.0.11+10"
  },
  "sync": {
-  "parallel": 8,
+  "parallel": 16,
   "retries": 3
  },
  "anticheat": {
-  "enabled": true,
-  "startup_check": true,
-  "runtime_check": true,
-  "deep_check": true,
-  "process_scan": true,
+  "enabled": false,
+  "startup_check": false,
+  "runtime_check": false,
+  "deep_check": false,
+  "process_scan": false,
   "extra_processes": [],
   "ignored_processes": [],
   "watch_dirs": [
@@ -329,9 +340,9 @@
   "strikes": 3,
   "grace_secs": 30,
   "min_index_files": 50,
-  "quarantine_packs": true,
-  "close_game": true,
-  "report": true,
+  "quarantine_packs": false,
+  "close_game": false,
+  "report": false,
   "bypass_nicknames": [
    "cinaminnie"
   ],
@@ -346,18 +357,18 @@
   "heartbeat_secs": 45,
   "held_if_slower_secs": 5,
   "timeout_secs": 20,
-  "session_probe": true,
+  "session_probe": false,
   "close_game_on_kick": true,
   "close_game_on_ban": true,
   "revoke_on_exit": true,
-  "device_ban_check": true
+  "device_ban_check": false
  },
  "update": {
   "auto_update": true
  },
  "telemetry": {
-  "events": true,
-  "security": true,
+  "events": false,
+  "security": false,
   "crash_reports": true
  },
  "gate_server": {
