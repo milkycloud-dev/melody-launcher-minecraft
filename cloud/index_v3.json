@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798235064,
+ "generated": 1798237645,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -837,6 +837,10 @@
    "sha256": "c2a690efe01cd3c45b4f9be8aeca176db676a4c4340229f2a15857de12bfa612",
    "size": 1195
   },
+  "config/cable_facades-common.toml": {
+   "sha256": "7188a23c245da1832d80f0ed1ee40490456d1519d34f97d712477a0fb39dd2c9",
+   "size": 1983
+  },
   "config/chat_heads.json5": {
    "sha256": "c70eb522a2341d978e9707c5b048ff4a12b818c4e703198411e31d3ad1d3de16",
    "size": 220
@@ -946,8 +950,8 @@
    "size": 31
   },
   "config/iris.properties": {
-   "sha256": "c888e33f49a62f628cc1f75e953f909f5df415d3b559a13bf25ccf53f7546316",
-   "size": 293
+   "sha256": "68326aa2d268c1dd26fc9d330b943fdf79320f29350cf15977ed76f9257ee24b",
+   "size": 292
   },
   "config/itemphysiclite-client.json": {
    "sha256": "0ed2e84e1c9b6ab06e2e0739cda61744c0481c1e30f3ba1cdfca184eee65c363",
@@ -1701,9 +1705,9 @@
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
    "size": 365498
   },
-  "mods/notebuns-veilfix-1.2.0.jar": {
-   "sha256": "203b8ba0d87cd728465e54c566ba3193a744746752422fad8708d08c5c332ebf",
-   "size": 20473
+  "mods/notebuns-veilfix-1.3.0.jar": {
+   "sha256": "d13f4d921e6f244c6947c9d16ab771d22db35c3c5a45572d14bfc3610c189309",
+   "size": 37700
   },
   "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar": {
    "sha256": "6fc7541451bb539d89eccc0cc33422182ab7955863af743230744293be73b738",
@@ -1910,8 +1914,8 @@
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "6fe01a067561f07aa5e2a6a7950e880d5c330b5af0a01940fc3f684af13798fa",
-   "size": 29116195,
+   "sha256": "1e4bde9195da1bd972d56e6824779ed1eedae7306e13e2f2aaed9a9a9431b099",
+   "size": 29116250,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1938,8 +1942,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798235064,
+  "source_generated": 1798237645,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T21:45:57Z"
+  "synced_at": "2026-12-25T22:28:44Z"
  }
 }
