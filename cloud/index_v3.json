@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798227543,
+ "generated": 1798228219,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1905,13 +1905,13 @@
    "extract_to": ""
   },
   "archives/libraries.zip": {
-   "sha256": "a4423aad9be9435fcf129752162c34c09b7224ee40cb9633293f801759ea3a63",
-   "size": 107928069,
+   "sha256": "9943e631f6b967c08457d63c851f0b9b12ecc1ebb8f3709164a6c26e09e5119d",
+   "size": 60112419,
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "887bd10b8b06c7c6db9268a6d4a7ff379c22332af1ed21d2873b0688a935881a",
-   "size": 33882965,
+   "sha256": "6fe01a067561f07aa5e2a6a7950e880d5c330b5af0a01940fc3f684af13798fa",
+   "size": 29116195,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1938,8 +1938,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798227543,
+  "source_generated": 1798228219,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T19:40:47Z"
+  "synced_at": "2026-12-25T19:50:19Z"
  }
 }
