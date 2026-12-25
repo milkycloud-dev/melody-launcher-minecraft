@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798225492,
+ "generated": 1798227543,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1693,9 +1693,9 @@
    "sha256": "05373be9148ecd3128f09b033265847932305203edb136b9b4329fcc51a9ca29",
    "size": 181148
   },
-  "mods/notebuns-menu-1.4.13.jar": {
-   "sha256": "f9fb7cc0b09732946a68bc7c312912d4ecece136e34b469e3d920ad08fcd0073",
-   "size": 60340
+  "mods/notebuns-menu-1.4.14.jar": {
+   "sha256": "d4e109e9f59b80d3ea10587f820b720b17c75d33c748aefb92146b0c67d7b19f",
+   "size": 76427
   },
   "mods/notebuns-radio-1.0.1.jar": {
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
@@ -1905,13 +1905,13 @@
    "extract_to": ""
   },
   "archives/libraries.zip": {
-   "sha256": "e6d104f1ec4e2a0246988eb8c9d5fbea23947fc80ce4f5c6a01dbc2a0c805fcd",
-   "size": 129672847,
+   "sha256": "a4423aad9be9435fcf129752162c34c09b7224ee40cb9633293f801759ea3a63",
+   "size": 107928069,
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "c809f2275938b28586c5a457b13ba289459d2f776babc0be770940d4d91a3813",
-   "size": 33938514,
+   "sha256": "887bd10b8b06c7c6db9268a6d4a7ff379c22332af1ed21d2873b0688a935881a",
+   "size": 33882965,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1938,8 +1938,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798225492,
+  "source_generated": 1798227543,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T19:06:35Z"
+  "synced_at": "2026-12-25T19:40:47Z"
  }
 }
