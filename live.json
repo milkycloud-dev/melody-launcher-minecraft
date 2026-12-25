@@ -1,6 +1,6 @@
 {
   "schema": "notebuns.live.v2",
-  "revision": 19,
+  "revision": 20,
   "generated": "2026-12-25T19:38:33Z",
   "settings": {
     "enable_news": true,
@@ -85,9 +85,9 @@
       "count": 4
     },
     "click_burst": {
-      "enabled": true,
+      "enabled": false,
       "sprite": "https://dl.inflexus.world/assets/decor/snowflake.png",
-      "count": 50
+      "count": 0
     }
   },
   "theme": {
