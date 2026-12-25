@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798223160,
+ "generated": 1798225492,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -918,8 +918,8 @@
    "size": 634
   },
   "config/fml.toml": {
-   "sha256": "990837d6f3bdd57f21c5bb7e566ed9ea50995c75c1e116d01d8bb41c854f5379",
-   "size": 1520
+   "sha256": "0f2d8b1633e30cf9e35f5b853f9f65cb838d619cda14dc8b81e8bb568b18ecc8",
+   "size": 1519
   },
   "config/fog/config.json": {
    "sha256": "4efd4e12a2e11d564458eb2b4bd4fbb81b2f451e87487577041353b7fa34ca9a",
@@ -1024,6 +1024,14 @@
   "config/libtooltips-client.toml": {
    "sha256": "142ba643d63cd3fb2c5a8650bc795b790b161c1cb02e3633d511befe3be675a6",
    "size": 168
+  },
+  "config/lightspeed-bootstrap-agent.jar": {
+   "sha256": "48ab6f2d6c6c43d3f916e86f81efcd8e775e2fd1ff911fe20f6de581a861ea54",
+   "size": 552460
+  },
+  "config/lightspeed-common.toml": {
+   "sha256": "3872ddfc5afd236f4b76872eda9532c8cc0de6a1b141c18b9a9ccbc251fdda89",
+   "size": 1521
   },
   "config/lithium.properties": {
    "sha256": "4e8f2e24b6fa5fd643e2b40fedacbc6d4c07d403288ee876d4ee8fe9bf58f45f",
@@ -1641,6 +1649,10 @@
    "sha256": "7e5e4e901a599a499bd510490ec12e72e8547e53b61790778fa7848852c451ec",
    "size": 2570708
   },
+  "mods/lightspeed-1.21.1-2.0.16.jar": {
+   "sha256": "b9b031d34927a946d186faf94ee8c972eb3fe49f3f347aab320f3a19d29ee28c",
+   "size": 1116482
+  },
   "mods/lithium-neoforge-0.15.4+mc1.21.1.jar": {
    "sha256": "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757",
    "size": 774220
@@ -1689,9 +1701,9 @@
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
    "size": 365498
   },
-  "mods/notebuns-veilfix-1.0.2.jar": {
-   "sha256": "5f7526110727b07ce2f47333b80dfc47f1af51caa0d84abfabedba35874d4ae1",
-   "size": 15089
+  "mods/notebuns-veilfix-1.1.0.jar": {
+   "sha256": "6743b62f153f140f37392e856adc8bed2d7dad0cd276136db199ebbe801bf2f7",
+   "size": 17875
   },
   "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar": {
    "sha256": "6fc7541451bb539d89eccc0cc33422182ab7955863af743230744293be73b738",
@@ -1898,8 +1910,8 @@
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "d1fb770e30e80c817c799205c611f3530af1c5ed3888b784500af8cda0d14d78",
-   "size": 33938396,
+   "sha256": "c809f2275938b28586c5a457b13ba289459d2f776babc0be770940d4d91a3813",
+   "size": 33938514,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1926,8 +1938,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798223160,
+  "source_generated": 1798225492,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T18:27:48Z"
+  "synced_at": "2026-12-25T19:06:35Z"
  }
 }
