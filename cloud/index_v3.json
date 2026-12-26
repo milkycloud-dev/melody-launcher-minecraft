@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798242529,
+ "generated": 1798245915,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1085,6 +1085,10 @@
    "sha256": "b1e3b38d612295f8d9dfa0fbdb538a992b7a1a3b7a766c491b4e9fdf3823396f",
    "size": 1177
   },
+  "config/notebuns-earlysplash.jar": {
+   "sha256": "32acc938b7be75dbcbc402cc85ffb32114a48179da12b81ac73063ed36cecfd7",
+   "size": 47266
+  },
   "config/notenoughanimations.json": {
    "sha256": "a2d22cc7d19765757c890486eda58fcd7bbfa1501cda91a94297ec40c61db9bc",
    "size": 3303
@@ -1693,9 +1697,9 @@
    "sha256": "05373be9148ecd3128f09b033265847932305203edb136b9b4329fcc51a9ca29",
    "size": 181148
   },
-  "mods/notebuns-menu-1.4.14.jar": {
-   "sha256": "d4e109e9f59b80d3ea10587f820b720b17c75d33c748aefb92146b0c67d7b19f",
-   "size": 76427
+  "mods/notebuns-menu-1.5.0.jar": {
+   "sha256": "b5b1900ad5eb1ce7394b62eba5aa1a111ea707cb624be2bf9b912cab47634efc",
+   "size": 1462142
   },
   "mods/notebuns-radio-1.0.1.jar": {
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
@@ -1910,8 +1914,8 @@
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "7f4e578d563a84074706a0221f71bfef15f6d3490200d6ac2946c7937baae27d",
-   "size": 29116289,
+   "sha256": "0c8eaf41dab0e3fc762b18cc571514318cc70f1ca946d5d6748cf2d045a8428b",
+   "size": 31024494,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1938,8 +1942,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798242529,
+  "source_generated": 1798245915,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-25T23:50:21Z"
+  "synced_at": "2026-12-26T00:46:53Z"
  }
 }
