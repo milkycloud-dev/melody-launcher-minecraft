@@ -1,7 +1,7 @@
 {
   "schema": "notebuns.live.v2",
-  "revision": 22,
-  "generated": "2026-12-25T19:38:33Z",
+  "revision": 23,
+  "generated": "2026-12-26T02:05:31Z",
   "settings": {
     "enable_news": true,
     "launcher_bg": "https://dl.inflexus.world/assets/backdrops/christmas-2026.jpg",
@@ -177,7 +177,7 @@
       "status"
     ],
     "settings_hidden": [],
-    "version": "changelog",
+    "version": "hidden",
     "header": {
       "logo": true,
       "title": true,
@@ -683,7 +683,7 @@
     "move.empty": "Старая папка пуста, переносить нечего",
     "move.scan": "Подсчёт файлов...",
     "move.verify": "Проверка целостности: {done} / {total}",
-    "nav.changelog": "Что нового",
+    "nav.changelog": "Что нового · 7.1.0",
     "nav.news": "Новости",
     "nav.news_editor": "Редактор",
     "nav.rules": "Правила",
