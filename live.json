@@ -1,6 +1,6 @@
 {
   "schema": "notebuns.live.v2",
-  "revision": 24,
+  "revision": 25,
   "generated": "2026-12-26T02:31:05Z",
   "settings": {
     "enable_news": true,
@@ -200,7 +200,7 @@
       }
     ],
     "top_exclude": [
-      "MilkyDev"
+      "milkydev"
     ],
     "top_chip": {
       "streamer_style": true,
@@ -239,7 +239,7 @@
     "blocked": false,
     "block_until": "",
     "allow_nicks": [
-      "MilkyDev"
+      "milkydev"
     ],
     "emergency_start": false,
     "nick_min": 3,
