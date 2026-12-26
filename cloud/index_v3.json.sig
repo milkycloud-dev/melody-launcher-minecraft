@@ -1,1 +1,1 @@
-{"v": 1, "alg": "ed25519", "kid": "content-2026-09", "sig": "2t4c4U4P2LNqmSnma2B3/AfjsQt6swHdf5B6vUV9tGRdRRviojcgu5UnZTtnFa0jZoSV+TtlaaE/QBu5T4ciDQ=="}
+{"v": 1, "alg": "ed25519", "kid": "content-2026-09", "sig": "AyhlTnhlenIq3044zqFQVOEuuplKUkZs5JXCRNJU18CDpf4o3LFNC/R/pCouWxk3WYGjMYGDfh4vn7KyotbyAA=="}
