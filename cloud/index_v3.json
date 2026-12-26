@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798252849,
+ "generated": 1798253883,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1697,9 +1697,9 @@
    "sha256": "05373be9148ecd3128f09b033265847932305203edb136b9b4329fcc51a9ca29",
    "size": 181148
   },
-  "mods/notebuns-menu-1.5.4.jar": {
-   "sha256": "341f9210848e0595484aa9b6799c45a22a156d6dd30dc9ae433eb8ee16b9f031",
-   "size": 1485345
+  "mods/notebuns-menu-1.5.5.jar": {
+   "sha256": "606a7e76005b801b28edb163121d9cbeeb88c22db483f7e67d0039ad73462bef",
+   "size": 1491498
   },
   "mods/notebuns-radio-1.0.1.jar": {
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
@@ -1942,8 +1942,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798252849,
+  "source_generated": 1798253883,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-26T02:42:04Z"
+  "synced_at": "2026-12-26T02:59:00Z"
  }
 }
