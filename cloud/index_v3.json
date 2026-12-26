@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798254421,
+ "generated": 1798255294,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1086,8 +1086,8 @@
    "size": 1177
   },
   "config/notebuns-earlysplash.jar": {
-   "sha256": "32acc938b7be75dbcbc402cc85ffb32114a48179da12b81ac73063ed36cecfd7",
-   "size": 47266
+   "sha256": "052238053db985af73f51a5584a0b30cf3a34487dd584ebd4ea3fe1aa05e23de",
+   "size": 61871
   },
   "config/notenoughanimations.json": {
    "sha256": "a2d22cc7d19765757c890486eda58fcd7bbfa1501cda91a94297ec40c61db9bc",
@@ -1697,9 +1697,9 @@
    "sha256": "05373be9148ecd3128f09b033265847932305203edb136b9b4329fcc51a9ca29",
    "size": 181148
   },
-  "mods/notebuns-menu-1.5.6.jar": {
-   "sha256": "61be91e5c750d868b503d1a04ac92adf0c301b77497792d6b1fc311cd54d4c9f",
-   "size": 1493459
+  "mods/notebuns-menu-1.6.0.jar": {
+   "sha256": "8df3adb065be84eee6aabda9e4bc493f3cbd677f1e1f625392589dfa1fa7d1f5",
+   "size": 1523089
   },
   "mods/notebuns-radio-1.0.1.jar": {
    "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
@@ -1942,8 +1942,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798254421,
+  "source_generated": 1798255294,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-26T03:08:19Z"
+  "synced_at": "2026-12-26T03:23:05Z"
  }
 }
