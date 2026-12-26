@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798255294,
+ "generated": 1798257543,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1086,8 +1086,8 @@
    "size": 1177
   },
   "config/notebuns-earlysplash.jar": {
-   "sha256": "052238053db985af73f51a5584a0b30cf3a34487dd584ebd4ea3fe1aa05e23de",
-   "size": 61871
+   "sha256": "5d42db128a65f011af4ae934891c091961cc5ac4ba206a62c2b6cd4817b4e0ce",
+   "size": 66392
   },
   "config/notenoughanimations.json": {
    "sha256": "a2d22cc7d19765757c890486eda58fcd7bbfa1501cda91a94297ec40c61db9bc",
@@ -1694,20 +1694,20 @@
    "size": 96316
   },
   "mods/notebuns-lobbypass-0.4.3-rc3.jar": {
-   "sha256": "05373be9148ecd3128f09b033265847932305203edb136b9b4329fcc51a9ca29",
-   "size": 181148
+   "sha256": "61235d23e1df1dd6d9456dcf9ae1bdacf9d735a14f5e74d4c3bfc903e5e4572f",
+   "size": 182693
   },
-  "mods/notebuns-menu-1.6.0.jar": {
-   "sha256": "8df3adb065be84eee6aabda9e4bc493f3cbd677f1e1f625392589dfa1fa7d1f5",
-   "size": 1523089
+  "mods/notebuns-menu-1.7.0.jar": {
+   "sha256": "8fa7b875f56560072f02d84e632b9b8089ee0e38495d96596a703d1b571c9493",
+   "size": 1552379
   },
   "mods/notebuns-radio-1.0.1.jar": {
-   "sha256": "f94e9b0610d5cd65341e589236257046d628e44410325b59a07ab39d1c127b51",
-   "size": 365498
+   "sha256": "b48405d4621c8e4d51796373a9e44d79f742c315368f690bd65fb33b736e7b21",
+   "size": 367018
   },
   "mods/notebuns-veilfix-1.3.1.jar": {
-   "sha256": "0008e3b71c6d54ca7a6c5dc0d6eb409a7f541d23dcb87e6ae56ccfaf1f25b401",
-   "size": 40191
+   "sha256": "c0f657fd53a0b533f6bd8dc91d02ab4f508787a38e7727affb7b87c40a97ad1e",
+   "size": 42990
   },
   "mods/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar": {
    "sha256": "6fc7541451bb539d89eccc0cc33422182ab7955863af743230744293be73b738",
@@ -1898,8 +1898,8 @@
    "size": 86
   },
   "shaderpacks/notebuns_shaders.zip": {
-   "sha256": "e0ea60cb0e66fe708a3d9449ce84244cbcb0999caf7954ff46c786fc1f23aaa3",
-   "size": 1162372
+   "sha256": "5fe10f61a59b62d4b243677c14c36ac6139bbafe1dbaaf0d2af7103653d0dbd5",
+   "size": 1160920
   }
  },
  "archives": {
@@ -1919,8 +1919,8 @@
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
-   "sha256": "c8f6b03ea2c320d6bd45f6608d20d4adda1bcd6384ce06ac98a9512918fb8b2d",
-   "size": 46762683,
+   "sha256": "dafcdf9aa0a65bbf379340bb7e5f80ae294fb0878991ed31ed9cdb3b63d2bdd4",
+   "size": 46779141,
    "extract_to": ""
   }
  },
@@ -1942,8 +1942,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798255294,
+  "source_generated": 1798257543,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-26T03:23:05Z"
+  "synced_at": "2026-12-26T04:00:31Z"
  }
 }
