@@ -1,11 +1,11 @@
 {
   "schema": "notebuns.live.v2",
-  "revision": 20,
+  "revision": 21,
   "generated": "2026-12-25T19:38:33Z",
   "settings": {
     "enable_news": true,
     "launcher_bg": "https://dl.inflexus.world/assets/backdrops/christmas-2026.jpg",
-    "launcher_logo": "https://dl.inflexus.world/assets/notebuns-site-icon.png",
+    "launcher_logo": "https://dl.inflexus.world/assets/notebuns-note-icon.png",
     "java_args": "-Xmx{RAM}m -Xms256m -Dfile.encoding=UTF-8",
     "server_host": "play.inflexus.world",
     "server_port": 25565,
@@ -753,7 +753,7 @@
     "sidebar.community": "Сообщество",
     "sidebar.expand": "Развернуть меню",
     "sidebar.site": "notebuns.inflexus.world",
-    "sidebar.title": "NoteBuns",
+    "sidebar.title": "INFLEXUS Launcher",
     "sidebar.top": "Топ-игрок за вчера",
     "sidebar.version": "Версия",
     "sidebar.version_hint": "Что нового в этой версии",
