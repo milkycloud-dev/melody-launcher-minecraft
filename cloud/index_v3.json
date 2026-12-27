@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798261916,
+ "generated": 1798331900,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1113,10 +1113,6 @@
    "sha256": "43f82b5a6640abbd07aaf5dc8d90f2f5c50fc81134ddb521c5348d761b893642",
    "size": 2941
   },
-  "config/resourceful-config-web.json": {
-   "sha256": "54df225af3105a33eb844d4a92c7a8d811e6cf474e9153cbe9c0b65db500aa08",
-   "size": 196
-  },
   "config/respackopts/_respackopts.conf": {
    "sha256": "8e42c76481421e2b3f3c83481e3920319b78b69c6c987e02e4c52bc7ea4e1be4",
    "size": 456
@@ -1942,8 +1938,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798261916,
+  "source_generated": 1798331900,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-26T05:13:22Z"
+  "synced_at": "2026-12-27T00:39:52Z"
  }
 }
