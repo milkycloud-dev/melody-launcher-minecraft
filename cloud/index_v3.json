@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798496611,
+ "generated": 1798497684,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -974,16 +974,16 @@
    "size": 162
   },
   "config/jei/jei-client.ini": {
-   "sha256": "670e95efd4b6944e738d76b2865a871773807155dc9ca359477016bf387472b7",
-   "size": 11427
+   "sha256": "13f2029fcce5954f09ce060a2a66eb94587b2b696c0c8e91f423ca0f42d01b9a",
+   "size": 11136
   },
   "config/jei/jei-colors.ini": {
    "sha256": "755f199a3868224bdccb2a8ffd8f1a4eb2d96140757f444ba31f8d677a66034f",
    "size": 1362
   },
   "config/jei/jei-debug.ini": {
-   "sha256": "de448b62bf642660f8777614f5f706694454c1eba8bfffb81440795cea5afe60",
-   "size": 1511
+   "sha256": "d047f4dd8501f18937e03d1158d823cab86b3805f7379305a0b015a070abf07c",
+   "size": 1439
   },
   "config/jei/jei-mod-id-format.ini": {
    "sha256": "0f7758b015952072ae6eb72f829f5be6530f81d79b190d3e45cd7955d201de85",
@@ -1741,6 +1741,10 @@
    "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167",
    "size": 84812
   },
+  "mods/pridelib-1.2.4+1.21.1-mojmap.jar": {
+   "sha256": "d458ea8308c25a2acf8f9bade3e2f8804ffc5ac9bfcffa8e3b5819287e824f17",
+   "size": 25657
+  },
   "mods/puffish_skills-0.19.2-1.21-neoforge.jar": {
    "sha256": "d96e4b5735bd05c7210892f75bf078a0a4cac67a8d99f28076e5a4a57fd4e2cd",
    "size": 652840
@@ -1786,8 +1790,8 @@
    "size": 13035732
   },
   "mods/shield_api-neoforge-2.2.0.jar": {
-   "sha256": "adbd8facfcaf318956d670ff3f0341c0d8e15e136ae9c00749a255e25a9c0194",
-   "size": 45428
+   "sha256": "dbb71893cee1c1685de79baadd819c5c3f1184daac99a14512e459f2e3010ee9",
+   "size": 44916
   },
   "mods/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar": {
    "sha256": "36c6ab0fd4b6e684e2d554c67d783067dced9906cfd2b75cae56dd9ede53407a",
@@ -1942,8 +1946,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798496611,
+  "source_generated": 1798497684,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-28T22:29:00Z"
+  "synced_at": "2026-12-28T22:44:00Z"
  }
 }
