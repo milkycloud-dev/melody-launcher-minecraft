@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798331900,
+ "generated": 1798436409,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1689,9 +1689,9 @@
    "sha256": "8e9086fefd2ef7d65d31946a91b9414a23cd1b777bbab08855039b130f0b8b2c",
    "size": 96316
   },
-  "mods/notebuns-lobbypass-0.4.3-rc3.jar": {
-   "sha256": "61235d23e1df1dd6d9456dcf9ae1bdacf9d735a14f5e74d4c3bfc903e5e4572f",
-   "size": 182693
+  "mods/notebuns-lobbypass-0.4.5.jar": {
+   "sha256": "fbb240694ac4fbc368b1e54a76b6baec20b8b51b47bd8bcbb59b44aa29e1117f",
+   "size": 253591
   },
   "mods/notebuns-menu-1.7.4.jar": {
    "sha256": "fcc87633cb88a0af380bdb0a9ed33adb11bd99c60acd7630ed1c0d90d52c4acc",
@@ -1938,8 +1938,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798331900,
+  "source_generated": 1798436409,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-27T00:39:52Z"
+  "synced_at": "2026-12-28T05:41:58Z"
  }
 }
