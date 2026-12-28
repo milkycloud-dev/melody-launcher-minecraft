@@ -1,6 +1,6 @@
 {
  "schema": 3,
- "generated": 1798436409,
+ "generated": 1798496611,
  "launcher_version": "3.0.0",
  "minecraft_version": "1.21.1",
  "base_url": "https://dl.inflexus.world/cloud/",
@@ -1333,41 +1333,41 @@
    "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
    "size": 122050
   },
-  "mods/BetterEnd-21.0.39.jar": {
-   "sha256": "92ff67030ef18d63f97d67ad07ce1f2d3d7c98adc66bcc901ba4521edffd06bf",
-   "size": 97734709
+  "mods/BetterEnd-21.0.48.jar": {
+   "sha256": "1223ec4712fbbbec8ac0405a75c888dcf73e7aa384a33c6b2af5a19fad717352",
+   "size": 98159091
   },
   "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar": {
    "sha256": "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26",
    "size": 481646
   },
-  "mods/Controlling-neoforge-1.21.1-19.0.5.jar": {
-   "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
-   "size": 77555
+  "mods/Controlling-neoforge-1.21.1-19.0.7.jar": {
+   "sha256": "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef",
+   "size": 77540
   },
   "mods/Drip_Sounds-0.6.4+1.21.8-NeoForge.jar": {
    "sha256": "56bf76eb91adbea532dde0c1f815c8ac4ca6a73d961b8fd033513c4f2b64ba27",
    "size": 54569
   },
-  "mods/Emojiful-Neoforge-1.21-5.2.4-all.jar": {
-   "sha256": "5a09713874ceccc50f433c26a50b6a44af8a4d01dd93ee1616f3d6fc32e7bf37",
-   "size": 259509
+  "mods/Emojiful-Neoforge-1.21-5.2.5-all.jar": {
+   "sha256": "a3a951953df67539f0aebd43dac2b088c7ccd7955af8bc412e696811d391277c",
+   "size": 261237
   },
   "mods/FarmersDelight-1.21.1-1.3.4.jar": {
    "sha256": "139ad7696462c89c03eea463f805abffa552526c5dadaadae221dd9624cb197c",
    "size": 3160490
   },
-  "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar": {
-   "sha256": "7d7b1d7b9f71d5303e42b2fa45f222a5ab06e0ef5982abb6da5dd9cc449b3702",
-   "size": 368896
+  "mods/ImmediatelyFast-NeoForge-1.6.16+1.21.1.jar": {
+   "sha256": "ba544000076d6c142c8a166f9b6319e3344223ca93265538ded6f48d67a98e21",
+   "size": 367825
   },
   "mods/InvMove-0.9.3+1.21.1-NeoForge.jar": {
    "sha256": "e84329e06d40346a88b3eda5985500ded34efad2ad30c43f1dd3a486eff58d1b",
    "size": 87005
   },
-  "mods/Jade-1.21.1-NeoForge-15.10.6.jar": {
-   "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
-   "size": 726853
+  "mods/Jade-1.21.1-NeoForge-15.11.0.jar": {
+   "sha256": "940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984",
+   "size": 738061
   },
   "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar": {
    "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
@@ -1381,9 +1381,9 @@
    "sha256": "ca193f0c69033d8f709f9e073a7c1ef4ea46714e5c2f94eb23ace12781c6aa68",
    "size": 77326
   },
-  "mods/The_Undergarden-1.21.1-0.9.6.jar": {
-   "sha256": "49e3db6ce2cf6864e9d45f0633de95bc3ef72cbd5ebffee493fca7198d30ccb0",
-   "size": 45294936
+  "mods/The_Undergarden-1.21.1-0.9.7.jar": {
+   "sha256": "ce0dc123cc7d2d245886cf246764a23fa1c9f0834a286a5294222e6f311e6f39",
+   "size": 45296193
   },
   "mods/adastra-1.21.1-1.16.26-neoforge.jar": {
    "sha256": "b8d1441e284db2e1e8ce5ffe739452633c90725312e476db8d8a0a4b64126856",
@@ -1409,9 +1409,9 @@
    "sha256": "43bf78569341397ac67901029bf199aa98cd11db70373bccfc87975b4a9c53bb",
    "size": 538832
   },
-  "mods/amendments-1.21-2.2.7-neoforge.jar": {
-   "sha256": "352d8d9752d9a3ca66a976535d28d622d21b8a1ec58d1876a3f34dbda6eb3253",
-   "size": 1212703
+  "mods/amendments-1.21-2.3.8-neoforge.jar": {
+   "sha256": "ffe9d822757e8bcb499295e9756ad892585c61e59da296775cf2d99a0bc08e14",
+   "size": 1261230
   },
   "mods/appleskin-neoforge-mc1.21-3.0.9.jar": {
    "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
@@ -1441,13 +1441,13 @@
    "sha256": "b2b20f3d44e824071284c14de3f4d3323d420e1c450040b339a5c37d2c382ad4",
    "size": 19809
   },
-  "mods/balm-neoforge-1.21.1-21.0.66.jar": {
-   "sha256": "6be660e1f6d169553bf44f66d4f78bb9e96a1d66ce108d9608819e3ce6bfba34",
-   "size": 783793
+  "mods/balm-neoforge-1.21.1-21.0.68.jar": {
+   "sha256": "41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5",
+   "size": 786009
   },
-  "mods/bclib-21.0.33.jar": {
-   "sha256": "2347063e9b3c73ff64c42bf51000ea204da30539e40cb4652d1405bc27569526",
-   "size": 2178362
+  "mods/bclib-21.0.37.jar": {
+   "sha256": "7e729d08ff39f380c89f536ea71295c011199b8adb80f5b51eeeb114aadc5c09",
+   "size": 2177742
   },
   "mods/beautify-neoforge-1.21.1-2.0.2.jar": {
    "sha256": "30fe272345eb016408d9144a7d33795a8bff0f33f68d9ab71805d0088b818f26",
@@ -1461,9 +1461,9 @@
    "sha256": "0446e9faa98b764ba010ac31e337d14ac96bbb2fbfeff9b599e1efd510dfde5a",
    "size": 1045389
   },
-  "mods/blueprint-1.21.1-8.2.0.jar": {
-   "sha256": "698b2e901e371202a583c1057fa50bb7b2415a359263b37dc8e62d3b73ea8a74",
-   "size": 1214507
+  "mods/blueprint-1.21.1-8.2.5.jar": {
+   "sha256": "2828d25a79d2ce20b7cf30e9466ec072f25c2cb778577882af3132d290695e22",
+   "size": 1253479
   },
   "mods/bookshelf-neoforge-1.21.1-21.1.81.jar": {
    "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76",
@@ -1481,13 +1481,13 @@
    "sha256": "a171b1dff609d11ef1cfc1cd191caedfcc61890de42baa591105ddf9b15f34f9",
    "size": 7440585
   },
-  "mods/chat_heads-0.15.7-neoforge-1.21.jar": {
-   "sha256": "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391",
-   "size": 91948
+  "mods/chat_heads-0.15.9-neoforge-1.21.jar": {
+   "sha256": "097f635a05e049c2e7b5636d2f171a48ac5973a424fd1ec56dd97df931b9984f",
+   "size": 91996
   },
-  "mods/chatanimation-neoforge-1.3.5+mc1.21.jar": {
-   "sha256": "94cdd57cdd4d64d60b51e31eb80d9f56e1fe841e21bb75e7f67d76fb5694694a",
-   "size": 1068711
+  "mods/chatanimation-neoforge-1.3.6+mc1.21.jar": {
+   "sha256": "37fcbec5dc8de45334e8d6d743413d088e422edc86fbebfd8529a128388fe42d",
+   "size": 1060695
   },
   "mods/citadel-1.21.1-2.7.6.jar": {
    "sha256": "9e12468c49e5a95b7adbf22b3b4d05bc55565989b89c40b985cd73bdfe63c3c2",
@@ -1497,17 +1497,17 @@
    "sha256": "de14d1671e25b5446b7a9cd17f3693202ddb78351675d166e2723cbeef7c27e7",
    "size": 353091
   },
-  "mods/cloth-config-15.0.140-neoforge.jar": {
-   "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
-   "size": 1163890
+  "mods/cloth-config-15.0.166-neoforge.jar": {
+   "sha256": "a9e5a11956b9e1600a7a11565987e2903cf20ef1208554c2daf8e6bba73c130f",
+   "size": 1164704
   },
   "mods/common-storage-lib-neoforge-1.21.1-0.0.10.jar": {
    "sha256": "921bd8d255a65b5e21a5c74aa661d1ea4ed034febcfbb5939da054ce08f9d109",
    "size": 309860
   },
-  "mods/copycats-3.0.9+mc.1.21.1-neoforge.jar": {
-   "sha256": "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e",
-   "size": 1799381
+  "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar": {
+   "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
+   "size": 1805121
   },
   "mods/corpse-neoforge-1.21.1-1.1.17-fix4.jar": {
    "sha256": "d8e9da8517dd8b2056f9f307d8bfced83ac0416b8e422a0f7c52d9772b51101b",
@@ -1517,9 +1517,9 @@
    "sha256": "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a",
    "size": 19123767
   },
-  "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar": {
-   "sha256": "a3f330d4757640f8715d991a43eedb826e4d0e51558d859c843ae6693bd35f1e",
-   "size": 33123131
+  "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar": {
+   "sha256": "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f",
+   "size": 33133981
   },
   "mods/critical_strike-neoforge-1.0.4+1.21.1.jar": {
    "sha256": "67c86b107ccf150e4cc2f9267a83550c795d34635ed7550ab3e04ee62b30bd3c",
@@ -1529,9 +1529,9 @@
    "sha256": "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a",
    "size": 30517
   },
-  "mods/curios-neoforge-9.5.1+1.21.1.jar": {
-   "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde",
-   "size": 410690
+  "mods/curios-neoforge-9.6.1+1.21.1.jar": {
+   "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+   "size": 411934
   },
   "mods/deeperdarker-neoforge-1.21.1-1.4.1.jar": {
    "sha256": "eee3f51222b0bcc714def002ff089ac9e131d3cae4575b542fd0a7dd101fe0af",
@@ -1561,9 +1561,9 @@
    "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43",
    "size": 861829
   },
-  "mods/entityculling-neoforge-1.11.3-mc1.21.1.jar": {
-   "sha256": "fa73ac70a3766568203b730a1573b4b54d88fb48dff4a33d8c4a80be9b8d17d5",
-   "size": 1510075
+  "mods/entityculling-neoforge-1.12.3-mc1.21.1.jar": {
+   "sha256": "a56939ac00f863e561c6e366561ccab75c30456ec35d15ecf754e5a6fa9571c4",
+   "size": 1526850
   },
   "mods/evenmoreinstruments-neoforge-1.21.1-6.2.jar": {
    "sha256": "cee9361c889be9a867393e08f49d10f99c06f80cb78a3e17c461c2ad3e4fcc08",
@@ -1585,9 +1585,9 @@
    "sha256": "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8",
    "size": 121559
   },
-  "mods/fwa+1.21.1-neoforge-1.3.4.jar": {
-   "sha256": "a2a857407a60f89fbca0c087d719301bd0a3d7abdbb75f3f16f1bdd58bf03b32",
-   "size": 406749
+  "mods/fwa+1.21.1-neoforge-1.3.19.jar": {
+   "sha256": "c2513ebdf45480eb50fd1bb92e5263daab67b9d89ca60fc8c363a20ad5dc0ed9",
+   "size": 418678
   },
   "mods/genshinstrument-neoforge-1.21.1-5.2.jar": {
    "sha256": "d23bb39ef38ddd0b7821d4fd531de915cd1e31a3e76ff416e162cb7bbaadefe7",
@@ -1605,9 +1605,9 @@
    "sha256": "a851b0d0aba315db4a2a7cecb20ea5caa6765a0fb0d66996a779c735d9dfaa16",
    "size": 250676
   },
-  "mods/horseman-neoforge-1.21.1-1.5.13.jar": {
-   "sha256": "6796004ed983691a502fb7686828d840adc79110ad8c582a68787a108a7ed355",
-   "size": 453902
+  "mods/horseman-neoforge-1.21.1-1.5.15.jar": {
+   "sha256": "96dd1dcfb099a6389a53ac1cb6552b71fd5c85d6c4d69a7c2dfe681f38111fc9",
+   "size": 455534
   },
   "mods/immersive_melodies-neoforge-0.8.6+1.21.1.jar": {
    "sha256": "d3bcb067dd78f39a94abdfdd1073b1cf3ceeb42beb43477fcaeb7dd673286d14",
@@ -1621,33 +1621,37 @@
    "sha256": "5f09d199dba1265e131ef1672597ea07857220e4cc2ff1dc754e8bd0e6378925",
    "size": 7350892
   },
-  "mods/jewelry-neoforge-2.5.1+1.21.1.jar": {
-   "sha256": "7f8d4ffab55a981607fd3b27dfe6c08d8bea43a8ab3c31afbdcba27a6765ceaa",
-   "size": 628210
+  "mods/jewelry-neoforge-2.5.2+1.21.1.jar": {
+   "sha256": "1373cd7146ad7a5b4f7c0171c4ca4cc4295e6a748644060ec460b05d6b905954",
+   "size": 628289
   },
-  "mods/lambdynamiclights-4.8.11+1.21.1.jar": {
-   "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763",
-   "size": 2023375
+  "mods/lambdynamiclights-4.8.12+1.21.1.jar": {
+   "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
+   "size": 2023379
   },
-  "mods/letsdo-bakery-neoforge-2.1.11.jar": {
-   "sha256": "7cf41c0fad07939f47b67550029a5335da4ca761ef567c50ced888240063d474",
-   "size": 1649471
+  "mods/letsdo-bakery-neoforge-2.1.12.jar": {
+   "sha256": "d7d433ff15b8cd1d721d67d3c51f07b1b6ba9e366db75387573e14b1729b7231",
+   "size": 1087926
   },
-  "mods/letsdo-brewery-neoforge-2.1.13.jar": {
-   "sha256": "86f19a428fd37fc4c6831dc940f401b178238c51f86a95da7809cc928c24df8b",
-   "size": 2230362
+  "mods/letsdo-brewery-neoforge-2.1.15.jar": {
+   "sha256": "cb88db393f4077d5749f3ae41a9e9893afd2d571c5741384de6f810fd72120c0",
+   "size": 1675265
   },
-  "mods/letsdo-farm_and_charm-neoforge-1.1.29.jar": {
-   "sha256": "cf5e8db36245a2d0644df364151b2b19494b4620a1b82d9e3d20eb62c1253f5f",
-   "size": 3414667
+  "mods/letsdo-farm_and_charm-neoforge-1.1.32.jar": {
+   "sha256": "f0cd11f74112b4428b3faaf7a6dae56178c172d84b58cf49ef88dd12aa3718c3",
+   "size": 3140039
   },
-  "mods/letsdo-furniture-neoforge-1.1.10.jar": {
-   "sha256": "c1677c358626307bc7578d71febc3500e37437ac15a304abe794886f1d0151f7",
-   "size": 4658652
+  "mods/letsdo-foundation-neoforge-1.1.5.jar": {
+   "sha256": "168b40daca9237e2db5e8d26ae1b5064b105787b15efc97fe3674b9eb8fee7e9",
+   "size": 1442095
   },
-  "mods/letsdo-vinery-neoforge-1.5.6.jar": {
-   "sha256": "7e5e4e901a599a499bd510490ec12e72e8547e53b61790778fa7848852c451ec",
-   "size": 2570708
+  "mods/letsdo-furniture-neoforge-1.1.11.jar": {
+   "sha256": "a0fe29279052239babd54bedb1b1356123837e451fd8a34187293379863dde0b",
+   "size": 4096125
+  },
+  "mods/letsdo-vinery-neoforge-1.5.7.jar": {
+   "sha256": "00b84c5a8b4521dbb0410544c8e5739da228fe1786ccfd5b3d267bbe0a8dfc2e",
+   "size": 2103881
   },
   "mods/lightspeed-1.21.1-2.0.16.jar": {
    "sha256": "b9b031d34927a946d186faf94ee8c972eb3fe49f3f347aab320f3a19d29ee28c",
@@ -1673,13 +1677,13 @@
    "sha256": "ee774b72135450ef9db1c7a75837304f30d05c3541e3a348c4f5769ab0f04912",
    "size": 47035
   },
-  "mods/modernfix-neoforge-5.29.1+mc1.21.1.jar": {
-   "sha256": "494c010b67e0b9dc9f37b0ba648d2898c14ee1b155ebda54bd4a8509e7c0bbfa",
-   "size": 633064
+  "mods/modernfix-neoforge-5.29.2+mc1.21.1.jar": {
+   "sha256": "6158bb73d1bd055d8266e577e8e8507cfcb345c2608fee82fab985b9fc69fb2d",
+   "size": 633044
   },
-  "mods/moonlight-1.21.1-3.8.3-neoforge.jar": {
-   "sha256": "d487a1101ab90998f5b4a2bceca42789e85a45c25700556de49fb9a2d2a11bd0",
-   "size": 2327347
+  "mods/moonlight-1.21.1-3.9.12-neoforge.jar": {
+   "sha256": "2ed54ad3000165eab8910750f97ef7244da53eb0f80265447f404a2fe7defe26",
+   "size": 2397437
   },
   "mods/moreculling-neoforge-1.21.1-1.0.11.jar": {
    "sha256": "fbde3e7f2d0489c465c6b9f1642e53b9ef9b07126b505ab0193fa8679f0466e1",
@@ -1741,9 +1745,9 @@
    "sha256": "d96e4b5735bd05c7210892f75bf078a0a4cac67a8d99f28076e5a4a57fd4e2cd",
    "size": 652840
   },
-  "mods/punchy-3.2a-neoforge-1.21.1.jar": {
-   "sha256": "a2f9f978dafd7f12dc6859f7c20f8b46c3753ad31a27dc786961cb652b5ab060",
-   "size": 4082306
+  "mods/punchy-3.2c-neoforge-1.21.1.jar": {
+   "sha256": "e2257ab2440117360a520cb7dd76cf7f697950b557562591b971d87c91d2f544",
+   "size": 4196618
   },
   "mods/ranged_weapon_api-neoforge-3.0.0+1.21.1.jar": {
    "sha256": "3011f512bdcc231778a225941187a70e4282b0b526d7d93f2b0896cde9b796c5",
@@ -1789,9 +1793,9 @@
    "sha256": "36c6ab0fd4b6e684e2d554c67d783067dced9906cfd2b75cae56dd9ede53407a",
    "size": 381204
   },
-  "mods/skill_tree-neoforge-1.6.1+1.21.1.jar": {
-   "sha256": "059150f9dfd3b97ddbf00eab2774abb260c5276e4932d4fb61be2dc77baa6cae",
-   "size": 2964225
+  "mods/skill_tree-neoforge-1.7.0+1.21.1.jar": {
+   "sha256": "55a5f89afc6be37763dd428b02addb7fa664577932ec064f989200b8a580e897",
+   "size": 2965874
   },
   "mods/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar": {
    "sha256": "ba10444a9ad39e84976b731a1048ee97ab16f378a1a0e71f4a3f3f817f774bd8",
@@ -1821,17 +1825,17 @@
    "sha256": "a57cd041be1bee86640861588ad9b4a3a032d2dedff8d44abf5305136e2f5854",
    "size": 222955
   },
-  "mods/starcatcher-3.3.10-NEOFORGE-1.21.1.jar": {
-   "sha256": "231e4673ac5a148989ca0eac59efc9bcebb62a6c88830ea5237e1a62f54936b4",
-   "size": 4814033
+  "mods/starcatcher-6.4-NEOFORGE-1.21.1.jar": {
+   "sha256": "f72c0e1e5aa97ac0ae59d93825e9ef9834a791cc2ab4ad06aa045cf96864c0fc",
+   "size": 7241520
   },
   "mods/structure_pool_api-neoforge-1.2.1+1.21.1.jar": {
    "sha256": "c18460025b07bc05fdc95bf62621c6b56f45e4eeb1c319f12787f39eb9315ea9",
    "size": 140459
   },
-  "mods/supplementaries-1.21.1-4.0.2-neoforge.jar": {
-   "sha256": "2c2e0c98e0cc21874d8b2130bc773a2a5a6cadd854b9c8163d0e1f32e2ddffb0",
-   "size": 13840377
+  "mods/supplementaries-1.21.1-4.1.10-neoforge.jar": {
+   "sha256": "34d84adafdde659487430f0911c4dd607c4fabe8bdc71fc352cfe0a941d60c70",
+   "size": 13949454
   },
   "mods/tf_dnv-neoforge-2.0.3.jar": {
    "sha256": "3c403356b1efa7640426039c6fb03e0468c78191accccd62d7d9d778eab45083",
@@ -1841,25 +1845,25 @@
    "sha256": "8bab1db6db37324d10d38ecc24d304d20115db3249712befc06be1d9824ea20e",
    "size": 128893
   },
-  "mods/travelersbackpack-neoforge-1.21.1-10.1.41.jar": {
-   "sha256": "c0fabf0ff28654f23a5a11697f2222377b5df2eb870deddd646e1f911ce0ffd1",
-   "size": 1444892
+  "mods/travelersbackpack-neoforge-1.21.1-10.1.43.jar": {
+   "sha256": "afe454cfa52c9983209008df1d8e6bc04206ad5f29407ff15c9bcdfefae04cc2",
+   "size": 1496493
   },
   "mods/twilightforest-1.21.1-4.8.3345-universal.jar": {
    "sha256": "493da16d10210f9f53a3c33b3d8fcb4ae9b14016ee420d753c894562bd9aba35",
    "size": 27154121
   },
-  "mods/veil-neoforge-1.21.1-4.6.1.jar": {
-   "sha256": "9c36694ac7be03a99a13a24c1fc5bfcfd892c9a0052445b942fea07c1e204ca0",
-   "size": 3414729
+  "mods/veil-neoforge-1.21.1-4.6.2.jar": {
+   "sha256": "a6bdfc3f71903a6265445621c2661ae86464e8e7d892a9a2bcc03932824a22c7",
+   "size": 3415572
   },
   "mods/voicechat-neoforge-1.21.1-2.6.28.jar": {
    "sha256": "319791595a51cc2d2b228cf7990532e563b364aae6536d8252399538924057ba",
    "size": 4936883
   },
-  "mods/waveycapes-neoforge-1.11.3-mc1.21.1.jar": {
-   "sha256": "f24f8bf4282c67f0cb9278e92264d801f7ccd4eafd7a76be1b836f525ec190a1",
-   "size": 1773645
+  "mods/waveycapes-neoforge-1.11.4-mc1.21.1.jar": {
+   "sha256": "226ad9504d45112003433551fb73f95b33b6f13a53a9afbf80f3586d22e5f685",
+   "size": 1773837
   },
   "mods/weaponmaster_ydm-1.21.1-neoforge-4.2.7.jar": {
    "sha256": "af0de505aef99fa9feca6b969932b28b834f4663dcb95c12bf65dccbe304a605",
@@ -1869,9 +1873,9 @@
    "sha256": "14356642c4b6e863362804082f97d6a88eb0d3360f7b23c1ee35224cd804ac79",
    "size": 4519814
   },
-  "mods/worldweaver-21.0.37.jar": {
-   "sha256": "8c2489f6fc085321fe268e041c1ef9f0c451ffcf51cc2943b827e9e9ba41e3d7",
-   "size": 2238915
+  "mods/worldweaver-21.0.38.jar": {
+   "sha256": "d8b1781ac9f1f095e3eadf4faf060f88ea9c86aff25e3937932dd7eb4abee37b",
+   "size": 2244407
   },
   "mods/wunderlib-21.0.12.jar": {
    "sha256": "7a096a1a3f863ed84068b29ca3ab3f547de590d13840251804cb29e7f334058d",
@@ -1910,8 +1914,8 @@
    "extract_to": ""
   },
   "archives/versions.zip": {
-   "sha256": "0c8eaf41dab0e3fc762b18cc571514318cc70f1ca946d5d6748cf2d045a8428b",
-   "size": 31024494,
+   "sha256": "43722ab7103180e46255efaee42b4358969bfe5c20ade7be11bc6f470fb26d37",
+   "size": 33919104,
    "extract_to": ""
   },
   "archives/shaderpacks.zip": {
@@ -1938,8 +1942,8 @@
  "_mirror": {
   "note": "Запасной индекс с теми же именами файлов и архивов, что на раздаче: переход на него ничего не перекачивает. Файлы берутся с зеркала 104. Генерируется автоматически.",
   "source": "https://download.inflexus.world/cloud/index_v3.json",
-  "source_generated": 1798436409,
+  "source_generated": 1798496611,
   "mirror": "https://dl.inflexus.world/cloud/",
-  "synced_at": "2026-12-28T05:41:58Z"
+  "synced_at": "2026-12-28T22:29:00Z"
  }
 }
