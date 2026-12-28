@@ -1,6 +1,6 @@
 {
   "schema": "notebuns.live.v2",
-  "revision": 25,
+  "revision": 26,
   "generated": "2026-12-26T02:31:05Z",
   "settings": {
     "enable_news": true,
@@ -373,7 +373,7 @@
     "auto_update": true
   },
   "telemetry": {
-    "events": false,
+    "events": true,
     "security": false,
     "crash_reports": true
   },
