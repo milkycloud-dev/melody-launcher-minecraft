@@ -1,6 +1,6 @@
 {
   "schema": "notebuns.live.v2",
-  "revision": 28,
+  "revision": 29,
   "generated": "2026-12-26T02:31:05Z",
   "settings": {
     "enable_news": true,
@@ -464,8 +464,8 @@
     "changelog.author_telegram": "Telegram автора",
     "changelog.empty": "Записей пока нет.",
     "changelog.error": "Не удалось загрузить список изменений. Проверьте подключение.",
-    "changelog.installed": "установлена",
-    "changelog.major": "крупное",
+    "changelog.installed": "базовая версия",
+    "changelog.major": "установлена",
     "changelog.title": "Список изменений",
     "common.cancel": "Отмена",
     "common.close": "Закрыть",
@@ -677,7 +677,7 @@
     "move.empty": "Старая папка пуста. Переносить нечего",
     "move.scan": "Считаем файлы…",
     "move.verify": "Проверка целостности: {done} / {total}",
-    "nav.changelog": "Что нового",
+    "nav.changelog": "Новое · 7.1.0",
     "nav.news": "Новости",
     "nav.news_editor": "Редактор",
     "nav.rules": "Правила",
